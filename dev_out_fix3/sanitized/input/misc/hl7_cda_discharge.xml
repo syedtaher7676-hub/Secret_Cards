@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ns0:ClinicalDocument xmlns:ns0="urn:hl7-org:v3">
-  <ns0:recordTarget><ns0:patientRole><ns0:id extension="[AADHAAR]" root="2.16.356.aadhaar" />
-    <ns0:patient><ns0:name>PSN-J52RKJA5</ns0:name></ns0:patient></ns0:patientRole></ns0:recordTarget>
-  <ns0:component><ns0:section><ns0:title>Discharge diagnosis</ns0:title><ns0:text>Dengue fever</ns0:text></ns0:section></ns0:component>
-</ns0:ClinicalDocument>

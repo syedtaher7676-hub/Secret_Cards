@@ -1,5 +1,0 @@
-NURSING NOTES - Ward 9 (Pulmonology), Bed 1 - PSN-WDVA44ZB
-
-28/11/2026 22:00 - [PATIENT_NAME] sahab ka BP 119/85, pulse 108. Bukhar 98 F. Paracetamol 650 mg diya.
-Next morning 06:00 - Patient ne raat theek se neend li. RBS 185 mg/dL.
-14:00 - [PATIENT_NAME] - K/C/O asthma. Attendant (S/o [RELATIVE_NAME]) informed about diet.

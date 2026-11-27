@@ -1,5 +1,0 @@
-NURSING NOTES - Ward 2 (Surgery), Bed 29 - PSN-94VEJ55K
-
-24/04/2027 22:00 - [PATIENT_NAME] ji ka BP 115/81, pulse 81. Bukhar 98 F. Paracetamol 650 mg diya.
-Next morning 06:00 - Patient ne raat theek se neend li. RBS 114 mg/dL.
-14:00 - [PATIENT_NAME] - K/C/O urinary tract infection. Attendant (W/o [RELATIVE_NAME]) informed about diet.

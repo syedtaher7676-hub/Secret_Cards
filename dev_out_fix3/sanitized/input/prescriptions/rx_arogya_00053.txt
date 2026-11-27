@@ -1,9 +1,0 @@
-Arogya Seva Sadan - ओपीडी पर्चा
-नाम: PSN-K7A0Z203   आयु: 60-79 वर्ष
-[VILLAGE]
-तारीख: 01/24/2026
-[PATIENT_NAME] को 8 दिन से बुखार है।
-Rx
-1. Tab Rifampicin + Isoniazid 450mg+300mg 1-0-0 x 5 days
-Adv: Low salt diet. Review after 2 wks.
-Dr. Ramesh Srivastava (MD Medicine)

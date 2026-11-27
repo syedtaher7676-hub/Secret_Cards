@@ -1,5 +1,0 @@
-NURSING NOTES - Ward 9 (Medicine), Bed 19 - PSN-8W8YX53K
-
-18-12-2026 22:00 - [PATIENT_NAME] ji ka BP 111/86, pulse 96. Bukhar 101 F. Paracetamol 650 mg diya.
-Next morning 06:00 - Patient ne raat theek se neend li. RBS 151 mg/dL.
-14:00 - [PATIENT_NAME] - K/C/O typhoid fever. Attendant (S/o [RELATIVE_NAME]) informed about diet.

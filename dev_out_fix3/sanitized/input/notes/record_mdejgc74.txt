@@ -1,5 +1,0 @@
-NURSING NOTES - Ward 5 (Neurology), Bed 11 - PSN-FWPYBADN
-
-21/09/2026 22:00 - [PATIENT_NAME] behenji ka BP 114/84, pulse 100. Bukhar 98 F. Paracetamol 650 mg diya.
-Next morning 06:00 - Patient ne raat theek se neend li. RBS 169 mg/dL.
-14:00 - [PATIENT_NAME] - K/C/O bell's palsy. Attendant (W/o [RELATIVE_NAME]) informed about diet.

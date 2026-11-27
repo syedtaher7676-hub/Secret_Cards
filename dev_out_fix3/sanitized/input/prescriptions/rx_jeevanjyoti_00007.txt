@@ -1,9 +1,0 @@
-Jeevan Jyoti Charitable Hospital - ओपीडी पर्चा
-नाम: PSN-5C9NBR6K   आयु: 60-69 वर्ष
-[VILLAGE]
-तारीख: 27-01-2027
-[PATIENT_NAME] को 6 दिन से बुखार है।
-Rx
-1. Cap Doxycycline 100 mg 1-0-1 x 5 days
-Adv: Low salt diet. Review after 2 wks.
-Dr. Ramesh Srivastava (MD Medicine)

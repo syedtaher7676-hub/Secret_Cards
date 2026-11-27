@@ -1,5 +1,0 @@
-NURSING NOTES - Ward 2 (Pulmonology), Bed 14 - PSN-JH9MJ4MF
-
-14/09/2025 22:00 - [PATIENT_NAME] ji ka BP 109/81, pulse 67. Bukhar 97 F. Paracetamol 650 mg diya.
-Next morning 06:00 - Patient ne raat theek se neend li. RBS 206 mg/dL.
-14:00 - [PATIENT_NAME] - K/C/O tuberculosis of lung. Attendant (W/o [RELATIVE_NAME]) informed about diet.

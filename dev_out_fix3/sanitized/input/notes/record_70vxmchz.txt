@@ -1,5 +1,0 @@
-NURSING NOTES - Ward 8 (Medicine), Bed 2 - PSN-7N96JC2M
-
-05/08/2026 22:00 - [PATIENT_NAME] ji ka BP 109/76, pulse 117. Bukhar 100 F. Paracetamol 650 mg diya.
-Next morning 06:00 - Patient ne raat theek se neend li. RBS 199 mg/dL.
-14:00 - [PATIENT_NAME] - K/C/O dengue. Attendant (W/o [RELATIVE_NAME]) informed about diet.

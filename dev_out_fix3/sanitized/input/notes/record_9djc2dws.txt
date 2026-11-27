@@ -1,5 +1,0 @@
-NURSING NOTES - Ward 2 (Surgery), Bed 4 - PSN-BTK2BETS
-
-16-09-2025 22:00 - [PATIENT_NAME] behenji ka BP 131/76, pulse 93. Bukhar 99 F. Paracetamol 650 mg diya.
-Next morning 06:00 - Patient ne raat theek se neend li. RBS 114 mg/dL.
-14:00 - [PATIENT_NAME] - K/C/O chronic kidney disease. Attendant (W/o [RELATIVE_NAME]) informed about diet.
