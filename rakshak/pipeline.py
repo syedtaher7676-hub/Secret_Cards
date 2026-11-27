@@ -786,8 +786,7 @@ def _sanitize_fhir(
                 entity_counts["DOB"] += 1
                 stats["generalized"] += 1
                 if pprof.suppress_dob:
-                    b_parsed = parse_date_str(str(res["birthDate"]), hint="iso")
-                    res["birthDate"] = f"{b_parsed[0].year:04d}" if b_parsed else "1970"
+                    res.pop("birthDate", None)
                 else:
                     res["birthDate"] = _shift_iso_or_date(str(res["birthDate"]), offset, "iso")
             for addr in res.get("address") or []:

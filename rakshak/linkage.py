@@ -72,6 +72,21 @@ def _has_conflict(c1: dict, c2: dict) -> bool:
         or (c1["emails"] & c2["emails"])
     )
     if not shared_strong:
+        # Different relatives (e.g. S/o Naresh vs S/o Suresh) indicate distinct homonyms
+        if c1["rel_firsts"] and c2["rel_firsts"] and c1["rel_firsts"].isdisjoint(c2["rel_firsts"]):
+            best_rel = max(fuzz.ratio(a, b) for a in c1["rel_firsts"] for b in c2["rel_firsts"])
+            if best_rel < 84:
+                return True
+        # Different PIN codes without a shared strong ID or DOB match indicate distinct people
+        if c1["pins"] and c2["pins"] and c1["pins"].isdisjoint(c2["pins"]) and not (c1["dobs"] & c2["dobs"]):
+            return True
+        # Two distinct MRNs issued by the same hospital prefix (e.g. SNJ/01 vs SNJ/02) are distinct patients
+        if not (c1["dobs"] & c2["dobs"]):
+            for pfx in c1["mrn_prefixes"] & c2["mrn_prefixes"]:
+                m1 = {m for m in c1["mrns"] if m.startswith(pfx)}
+                m2 = {m for m in c2["mrns"] if m.startswith(pfx)}
+                if m1 and m2 and m1.isdisjoint(m2):
+                    return True
         # Check swapped-order match (e.g. "Sharma, Anita" vs "Anita Sharma")
         swapped_match = bool(
             c1["first_phonetics"]
@@ -168,14 +183,17 @@ def resolve_identities(profiles: list[RecordProfile]) -> dict[tuple[str, str], s
         firsts = {t[0] for t in p.name_phonetics if t}
         lasts = {t[-1] for t in p.name_phonetics if len(t) >= 2}
         rel_firsts = {r[0] for r in p.rel_phonetics if r}
+        mrn_prefixes = {m.split("/", 1)[0] + "/" for m in p.mrns if "/" in m}
         clusters[i] = {
             "members": [i],
             "mrns": set(p.mrns),
+            "mrn_prefixes": mrn_prefixes,
             "aadhaars": set(p.aadhaars),
             "abhas": set(p.abhas),
             "pans": set(p.pans),
             "emails": set(p.emails),
             "phones": set(p.phones),
+            "pins": set(p.pins),
             "genders": set(p.genders),
             "dobs": set(p.dobs),
             "ages": bool(p.ages),
@@ -205,11 +223,13 @@ def resolve_identities(profiles: list[RecordProfile]) -> dict[tuple[str, str], s
         parent[rj] = ri
         c1["members"].extend(c2["members"])
         c1["mrns"] |= c2["mrns"]
+        c1["mrn_prefixes"] |= c2["mrn_prefixes"]
         c1["aadhaars"] |= c2["aadhaars"]
         c1["abhas"] |= c2["abhas"]
         c1["pans"] |= c2["pans"]
         c1["emails"] |= c2["emails"]
         c1["phones"] |= c2["phones"]
+        c1["pins"] |= c2["pins"]
         c1["genders"] |= c2["genders"]
         c1["dobs"] |= c2["dobs"]
         if c2["ages"]:
