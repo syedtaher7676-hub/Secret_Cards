@@ -1,0 +1,1301 @@
+{
+  "export": "LIMS bulk extract",
+  "results": [
+    {
+      "patient name": "PSN-KBBYT0TS",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 9.2,
+      "unit": "g/dL",
+      "date": "2027-02-06"
+    },
+    {
+      "patient name": "PSN-KBBYT0TS",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 10.52,
+      "unit": "mIU/L",
+      "date": "2026-07-06"
+    },
+    {
+      "patient name": "PSN-KBBYT0TS",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 8.8,
+      "unit": "%",
+      "date": "2027-01-10"
+    },
+    {
+      "patient name": "PSN-VQJHQM2G",
+      "uhid": "[MRN]",
+      "test": "Serum Creatinine",
+      "loinc": "2160-0",
+      "value": 1.1,
+      "unit": "mg/dL",
+      "date": "2026-04-14"
+    },
+    {
+      "patient name": "PSN-VQJHQM2G",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 137130,
+      "unit": "/uL",
+      "date": "2026-07-18"
+    },
+    {
+      "patient name": "PSN-VQJHQM2G",
+      "uhid": "[MRN]",
+      "test": "Serum Creatinine",
+      "loinc": "2160-0",
+      "value": 0.8,
+      "unit": "mg/dL",
+      "date": "2026-10-22"
+    },
+    {
+      "patient name": "PSN-N8TZECVY",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 260,
+      "unit": "mg/dL",
+      "date": "2026-07-30"
+    },
+    {
+      "patient name": "PSN-N8TZECVY",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 128,
+      "unit": "mmol/L",
+      "date": "2026-10-06"
+    },
+    {
+      "patient name": "PSN-N8TZECVY",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 14.7,
+      "unit": "g/dL",
+      "date": "2026-06-30"
+    },
+    {
+      "patient name": "PSN-5C9NBR6K",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 11.5,
+      "unit": "%",
+      "date": "2026-06-23"
+    },
+    {
+      "patient name": "PSN-5C9NBR6K",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 130,
+      "unit": "mmol/L",
+      "date": "2026-08-03"
+    },
+    {
+      "patient name": "PSN-5C9NBR6K",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 127894,
+      "unit": "/uL",
+      "date": "2026-09-30"
+    },
+    {
+      "patient name": "PSN-VCJBJDEJ",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 8.6,
+      "unit": "g/dL",
+      "date": "2026-04-28"
+    },
+    {
+      "patient name": "PSN-VCJBJDEJ",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 307,
+      "unit": "mg/dL",
+      "date": "2026-02-14"
+    },
+    {
+      "patient name": "PSN-VCJBJDEJ",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 41800,
+      "unit": "/uL",
+      "date": "2025-11-04"
+    },
+    {
+      "patient name": "PSN-9S65A99K",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 128646,
+      "unit": "/uL",
+      "date": "2026-08-17"
+    },
+    {
+      "patient name": "PSN-9S65A99K",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 13.8,
+      "unit": "g/dL",
+      "date": "2026-07-23"
+    },
+    {
+      "patient name": "PSN-9S65A99K",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 56927,
+      "unit": "/uL",
+      "date": "2027-03-31"
+    },
+    {
+      "patient name": "PSN-5P1BT87T",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 130,
+      "unit": "mmol/L",
+      "date": "2026-06-29"
+    },
+    {
+      "patient name": "PSN-5P1BT87T",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 15.5,
+      "unit": "g/dL",
+      "date": "2026-04-11"
+    },
+    {
+      "patient name": "PSN-5P1BT87T",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 5.4,
+      "unit": "%",
+      "date": "2025-12-30"
+    },
+    {
+      "patient name": "PSN-AW57XQ3T",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 9.6,
+      "unit": "g/dL",
+      "date": "2026-03-21"
+    },
+    {
+      "patient name": "PSN-AW57XQ3T",
+      "uhid": "[MRN]",
+      "test": "Serum Creatinine",
+      "loinc": "2160-0",
+      "value": 3.2,
+      "unit": "mg/dL",
+      "date": "2026-06-10"
+    },
+    {
+      "patient name": "PSN-AW57XQ3T",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 10.9,
+      "unit": "g/dL",
+      "date": "2025-12-08"
+    },
+    {
+      "patient name": "PSN-7KAK8AAH",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 143,
+      "unit": "mg/dL",
+      "date": "2026-07-19"
+    },
+    {
+      "patient name": "PSN-7KAK8AAH",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 11.4,
+      "unit": "g/dL",
+      "date": "2026-03-05"
+    },
+    {
+      "patient name": "PSN-7KAK8AAH",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 141,
+      "unit": "mmol/L",
+      "date": "2025-10-27"
+    },
+    {
+      "patient name": "PSN-195QVHQN",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 290515,
+      "unit": "/uL",
+      "date": "2026-12-12"
+    },
+    {
+      "patient name": "PSN-195QVHQN",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 9.3,
+      "unit": "g/dL",
+      "date": "2026-11-11"
+    },
+    {
+      "patient name": "PSN-195QVHQN",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 6.93,
+      "unit": "mIU/L",
+      "date": "2026-07-25"
+    },
+    {
+      "patient name": "PSN-RNPQVB8H",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 154139,
+      "unit": "/uL",
+      "date": "2025-10-29"
+    },
+    {
+      "patient name": "PSN-RNPQVB8H",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 237,
+      "unit": "mg/dL",
+      "date": "2025-11-24"
+    },
+    {
+      "patient name": "PSN-RNPQVB8H",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 265,
+      "unit": "mg/dL",
+      "date": "2026-07-24"
+    },
+    {
+      "patient name": "PSN-5ZFB92JG",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 128,
+      "unit": "mmol/L",
+      "date": "2026-04-09"
+    },
+    {
+      "patient name": "PSN-5ZFB92JG",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 255465,
+      "unit": "/uL",
+      "date": "2026-08-04"
+    },
+    {
+      "patient name": "PSN-5ZFB92JG",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 115,
+      "unit": "mg/dL",
+      "date": "2026-06-24"
+    },
+    {
+      "patient name": "PSN-87ZYRAZZ",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 8.0,
+      "unit": "g/dL",
+      "date": "2026-09-06"
+    },
+    {
+      "patient name": "PSN-87ZYRAZZ",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 8.8,
+      "unit": "%",
+      "date": "2026-07-04"
+    },
+    {
+      "patient name": "PSN-87ZYRAZZ",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 106050,
+      "unit": "/uL",
+      "date": "2027-02-18"
+    },
+    {
+      "patient name": "PSN-0XZWGB72",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 41534,
+      "unit": "/uL",
+      "date": "2025-09-17"
+    },
+    {
+      "patient name": "PSN-0XZWGB72",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 123766,
+      "unit": "/uL",
+      "date": "2026-01-17"
+    },
+    {
+      "patient name": "PSN-0XZWGB72",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 194,
+      "unit": "mg/dL",
+      "date": "2025-11-24"
+    },
+    {
+      "patient name": "PSN-PQZC6BS2",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 7.2,
+      "unit": "%",
+      "date": "2027-03-08"
+    },
+    {
+      "patient name": "PSN-PQZC6BS2",
+      "uhid": "[MRN]",
+      "test": "Total WBC Count",
+      "loinc": "6690-2",
+      "value": 13087,
+      "unit": "/uL",
+      "date": "2027-03-31"
+    },
+    {
+      "patient name": "PSN-PQZC6BS2",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 14.0,
+      "unit": "g/dL",
+      "date": "2027-01-04"
+    },
+    {
+      "patient name": "PSN-V28SV62F",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 15.2,
+      "unit": "g/dL",
+      "date": "2025-08-25"
+    },
+    {
+      "patient name": "PSN-V28SV62F",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 6.04,
+      "unit": "mIU/L",
+      "date": "2025-09-01"
+    },
+    {
+      "patient name": "PSN-V28SV62F",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 144,
+      "unit": "mmol/L",
+      "date": "2026-03-21"
+    },
+    {
+      "patient name": "PSN-JH9MJ4MF",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 59909,
+      "unit": "/uL",
+      "date": "2026-05-10"
+    },
+    {
+      "patient name": "PSN-JH9MJ4MF",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 11.0,
+      "unit": "g/dL",
+      "date": "2026-05-06"
+    },
+    {
+      "patient name": "PSN-JH9MJ4MF",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 269,
+      "unit": "mg/dL",
+      "date": "2026-01-19"
+    },
+    {
+      "patient name": "PSN-H1F79TMX",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 127377,
+      "unit": "/uL",
+      "date": "2026-12-13"
+    },
+    {
+      "patient name": "PSN-H1F79TMX",
+      "uhid": "[MRN]",
+      "test": "Serum Creatinine",
+      "loinc": "2160-0",
+      "value": 2.4,
+      "unit": "mg/dL",
+      "date": "2026-05-10"
+    },
+    {
+      "patient name": "PSN-H1F79TMX",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 6.9,
+      "unit": "%",
+      "date": "2026-08-04"
+    },
+    {
+      "patient name": "PSN-J52RKJA5",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 10.49,
+      "unit": "mIU/L",
+      "date": "2025-12-09"
+    },
+    {
+      "patient name": "PSN-J52RKJA5",
+      "uhid": "[MRN]",
+      "test": "Serum Creatinine",
+      "loinc": "2160-0",
+      "value": 1.4,
+      "unit": "mg/dL",
+      "date": "2026-01-29"
+    },
+    {
+      "patient name": "PSN-J52RKJA5",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 11.3,
+      "unit": "g/dL",
+      "date": "2026-07-28"
+    },
+    {
+      "patient name": "PSN-MR5V77E4",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 178,
+      "unit": "mg/dL",
+      "date": "2026-09-09"
+    },
+    {
+      "patient name": "PSN-MR5V77E4",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 10.6,
+      "unit": "%",
+      "date": "2026-06-01"
+    },
+    {
+      "patient name": "PSN-MR5V77E4",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 2.13,
+      "unit": "mIU/L",
+      "date": "2027-02-10"
+    },
+    {
+      "patient name": "PSN-H3PM98D1",
+      "uhid": "[MRN]",
+      "test": "Serum Creatinine",
+      "loinc": "2160-0",
+      "value": 2.7,
+      "unit": "mg/dL",
+      "date": "2025-12-31"
+    },
+    {
+      "patient name": "PSN-H3PM98D1",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 4.01,
+      "unit": "mIU/L",
+      "date": "2026-07-20"
+    },
+    {
+      "patient name": "PSN-H3PM98D1",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 65118,
+      "unit": "/uL",
+      "date": "2026-08-07"
+    },
+    {
+      "patient name": "PSN-8W8YX53K",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 306,
+      "unit": "mg/dL",
+      "date": "2026-08-26"
+    },
+    {
+      "patient name": "PSN-8W8YX53K",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 12.7,
+      "unit": "g/dL",
+      "date": "2026-05-03"
+    },
+    {
+      "patient name": "PSN-8W8YX53K",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 136,
+      "unit": "mmol/L",
+      "date": "2026-11-21"
+    },
+    {
+      "patient name": "PSN-RZJK8SSY",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 140,
+      "unit": "mmol/L",
+      "date": "2026-07-08"
+    },
+    {
+      "patient name": "PSN-RZJK8SSY",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 71774,
+      "unit": "/uL",
+      "date": "2026-08-23"
+    },
+    {
+      "patient name": "PSN-RZJK8SSY",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 9.7,
+      "unit": "g/dL",
+      "date": "2026-12-19"
+    },
+    {
+      "patient name": "PSN-SHXCH8DM",
+      "uhid": "[MRN]",
+      "test": "Total WBC Count",
+      "loinc": "6690-2",
+      "value": 4801,
+      "unit": "/uL",
+      "date": "2026-06-22"
+    },
+    {
+      "patient name": "PSN-SHXCH8DM",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 219712,
+      "unit": "/uL",
+      "date": "2026-03-25"
+    },
+    {
+      "patient name": "PSN-SHXCH8DM",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 238,
+      "unit": "mg/dL",
+      "date": "2026-03-08"
+    },
+    {
+      "patient name": "PSN-T8VB93R3",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 220,
+      "unit": "mg/dL",
+      "date": "2026-09-10"
+    },
+    {
+      "patient name": "PSN-T8VB93R3",
+      "uhid": "[MRN]",
+      "test": "Total WBC Count",
+      "loinc": "6690-2",
+      "value": 13475,
+      "unit": "/uL",
+      "date": "2026-06-04"
+    },
+    {
+      "patient name": "PSN-T8VB93R3",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 299,
+      "unit": "mg/dL",
+      "date": "2026-09-10"
+    },
+    {
+      "patient name": "PSN-K8FYB0AZ",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 6.7,
+      "unit": "%",
+      "date": "2026-09-08"
+    },
+    {
+      "patient name": "PSN-K8FYB0AZ",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 240124,
+      "unit": "/uL",
+      "date": "2026-03-06"
+    },
+    {
+      "patient name": "PSN-K8FYB0AZ",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 200,
+      "unit": "mg/dL",
+      "date": "2026-09-12"
+    },
+    {
+      "patient name": "PSN-B0RC8A3R",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 135,
+      "unit": "mmol/L",
+      "date": "2026-08-13"
+    },
+    {
+      "patient name": "PSN-B0RC8A3R",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 10.8,
+      "unit": "%",
+      "date": "2026-10-14"
+    },
+    {
+      "patient name": "PSN-B0RC8A3R",
+      "uhid": "[MRN]",
+      "test": "Serum Creatinine",
+      "loinc": "2160-0",
+      "value": 2.7,
+      "unit": "mg/dL",
+      "date": "2026-07-29"
+    },
+    {
+      "patient name": "PSN-K7A0Z203",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 9.6,
+      "unit": "%",
+      "date": "2026-02-03"
+    },
+    {
+      "patient name": "PSN-K7A0Z203",
+      "uhid": "[MRN]",
+      "test": "Total WBC Count",
+      "loinc": "6690-2",
+      "value": 7500,
+      "unit": "/uL",
+      "date": "2025-10-08"
+    },
+    {
+      "patient name": "PSN-K7A0Z203",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 1.1,
+      "unit": "mIU/L",
+      "date": "2026-07-14"
+    },
+    {
+      "patient name": "PSN-94VEJ55K",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 7.4,
+      "unit": "%",
+      "date": "2026-08-21"
+    },
+    {
+      "patient name": "PSN-94VEJ55K",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 164052,
+      "unit": "/uL",
+      "date": "2026-10-23"
+    },
+    {
+      "patient name": "PSN-94VEJ55K",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 116228,
+      "unit": "/uL",
+      "date": "2026-08-17"
+    },
+    {
+      "patient name": "PSN-4HTXVP88",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 1.24,
+      "unit": "mIU/L",
+      "date": "2026-10-13"
+    },
+    {
+      "patient name": "PSN-4HTXVP88",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 137,
+      "unit": "mmol/L",
+      "date": "2026-09-21"
+    },
+    {
+      "patient name": "PSN-4HTXVP88",
+      "uhid": "[MRN]",
+      "test": "Serum Creatinine",
+      "loinc": "2160-0",
+      "value": 2.5,
+      "unit": "mg/dL",
+      "date": "2026-11-24"
+    },
+    {
+      "patient name": "PSN-7N96JC2M",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 130,
+      "unit": "mmol/L",
+      "date": "2026-08-20"
+    },
+    {
+      "patient name": "PSN-7N96JC2M",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 212,
+      "unit": "mg/dL",
+      "date": "2026-11-26"
+    },
+    {
+      "patient name": "PSN-7N96JC2M",
+      "uhid": "[MRN]",
+      "test": "Total WBC Count",
+      "loinc": "6690-2",
+      "value": 13596,
+      "unit": "/uL",
+      "date": "2027-02-23"
+    },
+    {
+      "patient name": "PSN-FWPYBADN",
+      "uhid": "[MRN]",
+      "test": "Total WBC Count",
+      "loinc": "6690-2",
+      "value": 11389,
+      "unit": "/uL",
+      "date": "2026-07-28"
+    },
+    {
+      "patient name": "PSN-FWPYBADN",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 155,
+      "unit": "mg/dL",
+      "date": "2026-09-05"
+    },
+    {
+      "patient name": "PSN-FWPYBADN",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 7.8,
+      "unit": "%",
+      "date": "2027-02-19"
+    },
+    {
+      "patient name": "PSN-3M9SGM6F",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 6.82,
+      "unit": "mIU/L",
+      "date": "2027-02-15"
+    },
+    {
+      "patient name": "PSN-3M9SGM6F",
+      "uhid": "[MRN]",
+      "test": "Total WBC Count",
+      "loinc": "6690-2",
+      "value": 3820,
+      "unit": "/uL",
+      "date": "2027-02-11"
+    },
+    {
+      "patient name": "PSN-3M9SGM6F",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 8.9,
+      "unit": "mIU/L",
+      "date": "2026-09-20"
+    },
+    {
+      "patient name": "PSN-C30E15AE",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 9.5,
+      "unit": "%",
+      "date": "2026-06-04"
+    },
+    {
+      "patient name": "PSN-C30E15AE",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 2.92,
+      "unit": "mIU/L",
+      "date": "2026-08-26"
+    },
+    {
+      "patient name": "PSN-C30E15AE",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 132,
+      "unit": "mmol/L",
+      "date": "2026-07-28"
+    },
+    {
+      "patient name": "PSN-2BAMCQ3F",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 9.96,
+      "unit": "mIU/L",
+      "date": "2026-08-17"
+    },
+    {
+      "patient name": "PSN-2BAMCQ3F",
+      "uhid": "[MRN]",
+      "test": "Serum Creatinine",
+      "loinc": "2160-0",
+      "value": 3.2,
+      "unit": "mg/dL",
+      "date": "2026-12-23"
+    },
+    {
+      "patient name": "PSN-2BAMCQ3F",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 8.7,
+      "unit": "%",
+      "date": "2027-02-10"
+    },
+    {
+      "patient name": "PSN-WDVA44ZB",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 337551,
+      "unit": "/uL",
+      "date": "2026-07-02"
+    },
+    {
+      "patient name": "PSN-WDVA44ZB",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 307686,
+      "unit": "/uL",
+      "date": "2026-06-30"
+    },
+    {
+      "patient name": "PSN-WDVA44ZB",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 8.6,
+      "unit": "%",
+      "date": "2026-12-18"
+    },
+    {
+      "patient name": "PSN-7H27FGN5",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 11.5,
+      "unit": "%",
+      "date": "2027-04-01"
+    },
+    {
+      "patient name": "PSN-7H27FGN5",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 131,
+      "unit": "mmol/L",
+      "date": "2027-03-19"
+    },
+    {
+      "patient name": "PSN-7H27FGN5",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 237087,
+      "unit": "/uL",
+      "date": "2026-09-24"
+    },
+    {
+      "patient name": "PSN-M8P59AM7",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 8.7,
+      "unit": "%",
+      "date": "2025-11-26"
+    },
+    {
+      "patient name": "PSN-M8P59AM7",
+      "uhid": "[MRN]",
+      "test": "Serum Creatinine",
+      "loinc": "2160-0",
+      "value": 2.7,
+      "unit": "mg/dL",
+      "date": "2026-04-03"
+    },
+    {
+      "patient name": "PSN-M8P59AM7",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 14.1,
+      "unit": "g/dL",
+      "date": "2026-04-25"
+    },
+    {
+      "patient name": "PSN-ZBZNKA7M",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 1.55,
+      "unit": "mIU/L",
+      "date": "2025-08-26"
+    },
+    {
+      "patient name": "PSN-ZBZNKA7M",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 2.44,
+      "unit": "mIU/L",
+      "date": "2026-02-09"
+    },
+    {
+      "patient name": "PSN-ZBZNKA7M",
+      "uhid": "[MRN]",
+      "test": "Serum Creatinine",
+      "loinc": "2160-0",
+      "value": 2.2,
+      "unit": "mg/dL",
+      "date": "2026-03-18"
+    },
+    {
+      "patient name": "PSN-M1NNZEDZ",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 159020,
+      "unit": "/uL",
+      "date": "2027-01-25"
+    },
+    {
+      "patient name": "PSN-M1NNZEDZ",
+      "uhid": "[MRN]",
+      "test": "Total WBC Count",
+      "loinc": "6690-2",
+      "value": 7272,
+      "unit": "/uL",
+      "date": "2026-07-08"
+    },
+    {
+      "patient name": "PSN-M1NNZEDZ",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 8.34,
+      "unit": "mIU/L",
+      "date": "2026-05-28"
+    },
+    {
+      "patient name": "PSN-PG3QQ8PS",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 12.0,
+      "unit": "g/dL",
+      "date": "2026-07-05"
+    },
+    {
+      "patient name": "PSN-PG3QQ8PS",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 228,
+      "unit": "mg/dL",
+      "date": "2026-07-30"
+    },
+    {
+      "patient name": "PSN-PG3QQ8PS",
+      "uhid": "[MRN]",
+      "test": "Total WBC Count",
+      "loinc": "6690-2",
+      "value": 15775,
+      "unit": "/uL",
+      "date": "2026-08-16"
+    },
+    {
+      "patient name": "PSN-VQP7N4P1",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 143,
+      "unit": "mmol/L",
+      "date": "2027-01-03"
+    },
+    {
+      "patient name": "PSN-VQP7N4P1",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 7.9,
+      "unit": "%",
+      "date": "2026-09-28"
+    },
+    {
+      "patient name": "PSN-VQP7N4P1",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 10.31,
+      "unit": "mIU/L",
+      "date": "2026-12-31"
+    },
+    {
+      "patient name": "PSN-YFCCVGR4",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 259921,
+      "unit": "/uL",
+      "date": "2026-09-28"
+    },
+    {
+      "patient name": "PSN-YFCCVGR4",
+      "uhid": "[MRN]",
+      "test": "Total WBC Count",
+      "loinc": "6690-2",
+      "value": 12319,
+      "unit": "/uL",
+      "date": "2026-10-17"
+    },
+    {
+      "patient name": "PSN-YFCCVGR4",
+      "uhid": "[MRN]",
+      "test": "Total WBC Count",
+      "loinc": "6690-2",
+      "value": 9463,
+      "unit": "/uL",
+      "date": "2026-06-27"
+    },
+    {
+      "patient name": "PSN-N959ZT5P",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 13.7,
+      "unit": "g/dL",
+      "date": "2026-08-15"
+    },
+    {
+      "patient name": "PSN-N959ZT5P",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 11.4,
+      "unit": "%",
+      "date": "2026-07-16"
+    },
+    {
+      "patient name": "PSN-N959ZT5P",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 6.9,
+      "unit": "%",
+      "date": "2027-01-10"
+    },
+    {
+      "patient name": "PSN-8VT4JYVB",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 234013,
+      "unit": "/uL",
+      "date": "2026-06-02"
+    },
+    {
+      "patient name": "PSN-8VT4JYVB",
+      "uhid": "[MRN]",
+      "test": "HbA1c",
+      "loinc": "4548-4",
+      "value": 9.7,
+      "unit": "%",
+      "date": "2026-02-21"
+    },
+    {
+      "patient name": "PSN-8VT4JYVB",
+      "uhid": "[MRN]",
+      "test": "Serum Creatinine",
+      "loinc": "2160-0",
+      "value": 2.5,
+      "unit": "mg/dL",
+      "date": "2026-01-19"
+    },
+    {
+      "patient name": "PSN-BTK2BETS",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 12.1,
+      "unit": "g/dL",
+      "date": "2026-03-11"
+    },
+    {
+      "patient name": "PSN-BTK2BETS",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 6.75,
+      "unit": "mIU/L",
+      "date": "2026-05-08"
+    },
+    {
+      "patient name": "PSN-BTK2BETS",
+      "uhid": "[MRN]",
+      "test": "Random Blood Sugar",
+      "loinc": "2345-7",
+      "value": 258,
+      "unit": "mg/dL",
+      "date": "2025-10-11"
+    },
+    {
+      "patient name": "PSN-8VJ15JWH",
+      "uhid": "[MRN]",
+      "test": "Total WBC Count",
+      "loinc": "6690-2",
+      "value": 7075,
+      "unit": "/uL",
+      "date": "2026-03-03"
+    },
+    {
+      "patient name": "PSN-8VJ15JWH",
+      "uhid": "[MRN]",
+      "test": "Serum Sodium",
+      "loinc": "2951-2",
+      "value": 136,
+      "unit": "mmol/L",
+      "date": "2026-06-04"
+    },
+    {
+      "patient name": "PSN-8VJ15JWH",
+      "uhid": "[MRN]",
+      "test": "Platelet Count",
+      "loinc": "777-3",
+      "value": 241949,
+      "unit": "/uL",
+      "date": "2026-01-15"
+    },
+    {
+      "patient name": "PSN-FH5F9VXP",
+      "uhid": "[MRN]",
+      "test": "Haemoglobin",
+      "loinc": "718-7",
+      "value": 13.3,
+      "unit": "g/dL",
+      "date": "2026-08-26"
+    },
+    {
+      "patient name": "PSN-FH5F9VXP",
+      "uhid": "[MRN]",
+      "test": "TSH",
+      "loinc": "3016-3",
+      "value": 2.35,
+      "unit": "mIU/L",
+      "date": "2026-10-02"
+    },
+    {
+      "patient name": "PSN-FH5F9VXP",
+      "uhid": "[MRN]",
+      "test": "Serum Creatinine",
+      "loinc": "2160-0",
+      "value": 1.2,
+      "unit": "mg/dL",
+      "date": "2026-10-03"
+    }
+  ]
+}

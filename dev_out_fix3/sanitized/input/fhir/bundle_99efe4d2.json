@@ -1,0 +1,525 @@
+{
+  "resourceType": "Bundle",
+  "id": "752f8654-a016-4aab-95af-ee54864d11cb",
+  "meta": {
+    "lastUpdated": "2026-08-22T09:00:00+05:30",
+    "profile": [
+      "https://nrces.in/ndhm/fhir/r4/StructureDefinition/DocumentBundle"
+    ],
+    "source": "#PSN-K8FYB0AZ"
+  },
+  "identifier": {
+    "system": "https://sanjeevani.hospital.example/bundles",
+    "value": "752f8654-a016-4aab-95af-ee54864d11cb"
+  },
+  "type": "document",
+  "timestamp": "2026-08-22T09:00:00+05:30",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:527a7f71-266e-40f3-8f77-960453b372b9",
+      "resource": {
+        "resourceType": "Composition",
+        "id": "527a7f71-266e-40f3-8f77-960453b372b9",
+        "status": "final",
+        "type": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "373942005",
+              "display": "Discharge summary"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:15d90edd-783d-459f-bfa8-914afda50870",
+          "display": "PSN-K8FYB0AZ"
+        },
+        "encounter": {
+          "reference": "urn:uuid:c11eabea-0ab5-4c4a-ab31-46a5ba229759"
+        },
+        "date": "2026-08-22T09:00:00+05:30",
+        "author": [
+          {
+            "reference": "urn:uuid:88d87d36-20ea-4afd-a756-b419e6ee710b",
+            "display": "Dr. Harjeet Bedi"
+          }
+        ],
+        "title": "Discharge Summary",
+        "section": [
+          {
+            "title": "Diagnosis",
+            "entry": [
+              {
+                "reference": "urn:uuid:bd44d9f1-3389-4698-9cae-2e76818ea6bb"
+              }
+            ]
+          },
+          {
+            "title": "Medications",
+            "entry": [
+              {
+                "reference": "urn:uuid:82872532-0ce1-4075-9287-8c90c2243a97"
+              },
+              {
+                "reference": "urn:uuid:d5bad0ba-2729-45a2-b46a-8e2d46080c30"
+              },
+              {
+                "reference": "urn:uuid:67e95972-2c1e-4385-b81c-8ed4caad6833"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:15d90edd-783d-459f-bfa8-914afda50870",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "15d90edd-783d-459f-bfa8-914afda50870",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">PSN-K8FYB0AZ, 50-59 yrs, female, [MRN]</div>"
+        },
+        "identifier": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ]
+            },
+            "system": "https://sanjeevani.hospital.example/uhid",
+            "value": "PSN-K8FYB0AZ"
+          },
+          {
+            "system": "https://healthid.abdm.gov.in",
+            "value": "[ABHA_NUMBER]"
+          }
+        ],
+        "name": [
+          {
+            "text": "PSN-K8FYB0AZ"
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "[PHONE]",
+            "use": "mobile"
+          }
+        ],
+        "gender": "female",
+        "address": [
+          {
+            "line": [
+              "[HOUSE], [TEHSIL], Distt. Unnao"
+            ],
+            "city": "Unnao",
+            "district": "Unnao",
+            "state": "Uttar Pradesh",
+            "postalCode": "209***",
+            "country": "IN"
+          }
+        ],
+        "contact": [
+          {
+            "relationship": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+                    "code": "N",
+                    "display": "Next-of-Kin"
+                  }
+                ],
+                "text": "Husband"
+              }
+            ],
+            "name": {
+              "text": "[RELATIVE_NAME]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:88d87d36-20ea-4afd-a756-b419e6ee710b",
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "88d87d36-20ea-4afd-a756-b419e6ee710b",
+        "name": [
+          {
+            "text": "Dr. Harjeet Bedi"
+          }
+        ],
+        "qualification": [
+          {
+            "code": {
+              "text": "MD Pulmonary Medicine"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:02d0a90b-74b3-4b0a-aa70-c4a12246e1cd",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "02d0a90b-74b3-4b0a-aa70-c4a12246e1cd",
+        "name": "Sanjeevani Multispeciality Hospital",
+        "address": [
+          {
+            "city": "Lucknow",
+            "state": "Uttar Pradesh",
+            "country": "IN"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:c11eabea-0ab5-4c4a-ab31-46a5ba229759",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "c11eabea-0ab5-4c4a-ab31-46a5ba229759",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "IMP",
+          "display": "inpatient encounter"
+        },
+        "identifier": [
+          {
+            "system": "https://sanjeevani.hospital.example/ipd",
+            "value": "[MRN]"
+          }
+        ],
+        "subject": {
+          "reference": "urn:uuid:15d90edd-783d-459f-bfa8-914afda50870"
+        },
+        "period": {
+          "start": "2026-08-12T15:30:00+05:30",
+          "end": "2026-08-22T09:00:00+05:30"
+        },
+        "location": [
+          {
+            "location": {
+              "display": "Ward 5 (Pulmonology)"
+            }
+          }
+        ],
+        "serviceProvider": {
+          "reference": "urn:uuid:02d0a90b-74b3-4b0a-aa70-c4a12246e1cd"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:bd44d9f1-3389-4698-9cae-2e76818ea6bb",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "bd44d9f1-3389-4698-9cae-2e76818ea6bb",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10",
+              "code": "J18.9",
+              "display": "Pneumonia, unspecified organism"
+            }
+          ],
+          "text": "Pneumonia, unspecified organism"
+        },
+        "subject": {
+          "reference": "urn:uuid:15d90edd-783d-459f-bfa8-914afda50870"
+        },
+        "encounter": {
+          "reference": "urn:uuid:c11eabea-0ab5-4c4a-ab31-46a5ba229759"
+        },
+        "recordedDate": "2026-08-12"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:e08f49aa-6ff3-4c21-b571-28196574496e",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "e08f49aa-6ff3-4c21-b571-28196574496e",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:15d90edd-783d-459f-bfa8-914afda50870"
+        },
+        "effectiveDateTime": "2026-08-12T15:30:00+05:30",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 108,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 84,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7c5180be-1e5e-493a-98ea-8d4766953940",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "7c5180be-1e5e-493a-98ea-8d4766953940",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Haemoglobin"
+            }
+          ],
+          "text": "Haemoglobin"
+        },
+        "subject": {
+          "reference": "urn:uuid:15d90edd-783d-459f-bfa8-914afda50870"
+        },
+        "effectiveDateTime": "2026-08-12T15:30:00+05:30",
+        "valueQuantity": {
+          "value": 11.1,
+          "unit": "g/dL"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2fde2a0c-3b1b-453a-b7e7-e7a12956156c",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "2fde2a0c-3b1b-453a-b7e7-e7a12956156c",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2345-7",
+              "display": "Random Blood Sugar"
+            }
+          ],
+          "text": "Random Blood Sugar"
+        },
+        "subject": {
+          "reference": "urn:uuid:15d90edd-783d-459f-bfa8-914afda50870"
+        },
+        "effectiveDateTime": "2026-08-12T15:30:00+05:30",
+        "valueQuantity": {
+          "value": 99,
+          "unit": "mg/dL"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:c93a581d-ae6b-4b4d-9533-eb03ee23bdbe",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "c93a581d-ae6b-4b4d-9533-eb03ee23bdbe",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Serum Creatinine"
+            }
+          ],
+          "text": "Serum Creatinine"
+        },
+        "subject": {
+          "reference": "urn:uuid:15d90edd-783d-459f-bfa8-914afda50870"
+        },
+        "effectiveDateTime": "2026-08-12T15:30:00+05:30",
+        "valueQuantity": {
+          "value": 3.0,
+          "unit": "mg/dL"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:f911158d-0f5a-4bf6-b40d-ceebe8cf1451",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "f911158d-0f5a-4bf6-b40d-ceebe8cf1451",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "6690-2",
+              "display": "Total WBC Count"
+            }
+          ],
+          "text": "Total WBC Count"
+        },
+        "subject": {
+          "reference": "urn:uuid:15d90edd-783d-459f-bfa8-914afda50870"
+        },
+        "effectiveDateTime": "2026-08-12T15:30:00+05:30",
+        "valueQuantity": {
+          "value": 13000,
+          "unit": "/uL"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:c593fd77-32e4-4721-a4fb-25912aef15e2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "c593fd77-32e4-4721-a4fb-25912aef15e2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2951-2",
+              "display": "Serum Sodium"
+            }
+          ],
+          "text": "Serum Sodium"
+        },
+        "subject": {
+          "reference": "urn:uuid:15d90edd-783d-459f-bfa8-914afda50870"
+        },
+        "effectiveDateTime": "2026-08-12T15:30:00+05:30",
+        "valueQuantity": {
+          "value": 135,
+          "unit": "mmol/L"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:82872532-0ce1-4075-9287-8c90c2243a97",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "82872532-0ce1-4075-9287-8c90c2243a97",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Azithromycin 500 mg"
+        },
+        "subject": {
+          "reference": "urn:uuid:15d90edd-783d-459f-bfa8-914afda50870"
+        },
+        "authoredOn": "2026-08-22",
+        "dosageInstruction": [
+          {
+            "text": "500 mg OD x 3 days (1-0-0) after food"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:d5bad0ba-2729-45a2-b46a-8e2d46080c30",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "d5bad0ba-2729-45a2-b46a-8e2d46080c30",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Paracetamol 650 mg"
+        },
+        "subject": {
+          "reference": "urn:uuid:15d90edd-783d-459f-bfa8-914afda50870"
+        },
+        "authoredOn": "2026-08-22",
+        "dosageInstruction": [
+          {
+            "text": "650 mg SOS (1-1-1) if fever"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:67e95972-2c1e-4385-b81c-8ed4caad6833",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "67e95972-2c1e-4385-b81c-8ed4caad6833",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Pantoprazole 40 mg"
+        },
+        "subject": {
+          "reference": "urn:uuid:15d90edd-783d-459f-bfa8-914afda50870"
+        },
+        "authoredOn": "2026-08-22",
+        "dosageInstruction": [
+          {
+            "text": "40 mg OD (1-0-0) before breakfast"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:75ebf04e-4258-4ce2-8760-7749ed7c6b2a",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "75ebf04e-4258-4ce2-8760-7749ed7c6b2a",
+        "status": "current",
+        "type": {
+          "text": "Referral letter"
+        },
+        "subject": {
+          "reference": "urn:uuid:15d90edd-783d-459f-bfa8-914afda50870"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "language": "en",
+              "data": "UmVmZXJyYWw6IFtQQVRJRU5UX05BTUVdIChbTVJOXSksIG1vYmlsZSBbUEhPTkVdLCByZWZlcnJlZCBmb3IgZm9sbG93LXVwIG9mIFBuZXVtb25pYSwgdW5zcGVjaWZpZWQgb3JnYW5pc20u",
+              "title": "Referral letter"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

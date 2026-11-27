@@ -1,0 +1,27 @@
+SANJEEVANI MULTISPECIALITY HOSPITAL, LUCKNOW
+DISCHARGE SUMMARY
+
+Patient Name: PSN-7N96JC2M        Age/Sex: 40-59 Yrs/F
+UHID: [MRN]        IPD No: [MRN]
+W/o [RELATIVE_NAME]
+Address: [HOUSE], [LOCALITY], [LOCALITY], [VILLAGE], [TEHSIL], Distt. [DISTRICT] - [PIN]
+Mobile: [PHONE]
+ABHA No: [ABHA_NUMBER]
+Consultant: Dr. Vandana Kulshrestha (MD Medicine)
+Ward/Bed: Ward 1 (Medicine) / Bed 20
+Date of Admission: 05/08/2026
+Date of Discharge: 14/08/2026
+
+Diagnosis: Dengue, unspecified (A97.9); Type 2 diabetes mellitus without complications (E11.9); Addison's disease (E27.1); 
+Presenting complaints: C/O fever for 9 days, generalised weakness.
+History: K/C/O DM2 x 6 yrs. No significant past history.
+Course in hospital: Patient admitted with above complaints. BP 109/76 mmHg, Pulse 117/min, Temp 100.6 F, SpO2 92%. Haemoglobin 9.8 g/dL. HbA1c 7.7 %. Random Blood Sugar 305 mg/dL. Treated conservatively. [PATIENT_NAME] ki condition ab stable hai.
+
+Medications on discharge:
+ 1. Tab Paracetamol 650 mg 1-1-1 x 30 days
+ 2. Tab Metformin 500 mg 1-0-1 x 15 days
+ 3. Tab Glimepiride 1 mg 1-0-0 x 15 days
+ 4. Tab Pantoprazole 40 mg 1-0-0 x 30 days
+
+Advice: Low salt, diabetic diet. Review in OPD after 2 weeks with Dr. Vandana Kulshrestha.
+Attendant: [RELATIVE_NAME], Mob. [PHONE]

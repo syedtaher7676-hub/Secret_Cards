@@ -1,0 +1,175 @@
+{
+  "_export meta": {
+    "system": "eHospital OPD module",
+    "hospital": "Jeevan Jyoti Charitable Hospital",
+    "exported by": "opd.records.clerk",
+    "generated at": "2026-09-28T18:00:00+05:30",
+    "source path": "D:\\HIS\\exports\\opd\\[PATIENT_NAME] [MRN]\\visits 2026 09.json"
+  },
+  "visits": [
+    {
+      "visit id": "OPD/26/09/00139",
+      "patient ref": "PSN-195QVHQN",
+      "visit date": "11-01-2027",
+      "department": "Pulmonology",
+      "doctor": "Dr. Harjeet Bedi",
+      "complaints": "C/O fever for 7 days",
+      "history": "K/C/O DM2 x 10 yrs",
+      "vitals": {
+        "bp": "114/75",
+        "pulse": 102,
+        "temp f": 98.0,
+        "spo2": 93,
+        "weight kg": 80
+      },
+      "diagnosis": [
+        {
+          "code": "A15.0",
+          "display": "Tuberculosis of lung"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Rifampicin + Isoniazid",
+          "strength": "450 mg + 300 mg",
+          "frequency": "1-0-0",
+          "duration": "30 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 114/75, khana kam kha rahe hain. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "20-39/F",
+        "mobile": "[PHONE]"
+      }
+    },
+    {
+      "visit id": "OPD/26/09/00140",
+      "patient ref": "PSN-8W8YX53K",
+      "visit date": "03-11-2026",
+      "department": "Medicine",
+      "doctor": "Dr. Vandana Kulshrestha",
+      "complaints": "C/O pain abdomen x 6 days",
+      "history": "No H/O DM/HTN",
+      "vitals": {
+        "bp": "133/69",
+        "pulse": 66,
+        "temp f": 101.3,
+        "spo2": 96,
+        "weight kg": 76
+      },
+      "diagnosis": [
+        {
+          "code": "A01.0",
+          "display": "Typhoid fever"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Ceftriaxone",
+          "strength": "1 g",
+          "frequency": "IV",
+          "duration": "5 days"
+        },
+        {
+          "drug": "Paracetamol",
+          "strength": "650 mg",
+          "frequency": "1-1-1",
+          "duration": "5 days"
+        },
+        {
+          "drug": "Pantoprazole",
+          "strength": "40 mg",
+          "frequency": "1-0-0",
+          "duration": "14 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 133/69, bukhar utar gaya hai. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "20-39/M",
+        "mobile": "[PHONE]"
+      }
+    },
+    {
+      "visit id": "OPD/26/09/00141",
+      "patient ref": "PSN-T8VB93R3",
+      "visit date": "30-10-2026",
+      "department": "Pulmonology",
+      "doctor": "Dr. Harjeet Bedi",
+      "complaints": "C/O cough with expectoration x 8 weeks",
+      "history": "K/C/O HTN on treatment",
+      "vitals": {
+        "bp": "142/98",
+        "pulse": 99,
+        "temp f": 102.4,
+        "spo2": 97,
+        "weight kg": 58
+      },
+      "diagnosis": [
+        {
+          "code": "J18.9",
+          "display": "Pneumonia, unspecified organism"
+        },
+        {
+          "code": "A09",
+          "display": "Infectious gastroenteritis and colitis, unspecified"
+        },
+        {
+          "code": "I10",
+          "display": "Essential (primary) hypertension"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Azithromycin",
+          "strength": "500 mg",
+          "frequency": "1-0-0",
+          "duration": "30 days"
+        },
+        {
+          "drug": "Paracetamol",
+          "strength": "650 mg",
+          "frequency": "1-1-1",
+          "duration": "7 days"
+        },
+        {
+          "drug": "ORS",
+          "strength": "1 sachet",
+          "frequency": "after each loose stool",
+          "duration": "7 days"
+        },
+        {
+          "drug": "Amlodipine",
+          "strength": "5 mg",
+          "frequency": "0-0-1",
+          "duration": "14 days"
+        },
+        {
+          "drug": "Telmisartan",
+          "strength": "40 mg",
+          "frequency": "1-0-0",
+          "duration": "7 days"
+        },
+        {
+          "drug": "Ramipril",
+          "strength": "5 mg",
+          "frequency": "0-0-1",
+          "duration": "30 days"
+        },
+        {
+          "drug": "Pantoprazole",
+          "strength": "40 mg",
+          "frequency": "1-0-0",
+          "duration": "14 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 142/98, dawai time pe le rahe hain. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "20-39/M",
+        "mobile": "[PHONE]"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+Jeevan Jyoti Charitable Hospital, Barabanki
+डिस्चार्ज सारांश
+
+मरीज़ का नाम: PSN-8VJ15JWH    आयु: 80-99 वर्ष / पुरुष
+पिता का नाम: [PATIENT_NAME]
+पंजीकरण सं.: [MRN]    आईपीडी सं.: [MRN]
+पता: [HOUSE], [VILLAGE], [TEHSIL], जिला [DISTRICT] - [PIN]
+मोबाइल: [PHONE]
+भर्ती की तारीख: 27-07-2026
+छुट्टी की तारीख: 31-07-2026
+
+निदान: सीओपीडी (J44.9); काला-अज़ार (B55.0); 
+मरीज़ को 7 दिन से बुखार था। BP 116/86, Pulse 85/min।
+
+Medications on discharge:
+ 1. Inh Salbutamol inhaler 100 mcg 2 puffs x 15 days
+
+Advice: Low salt, diabetic diet. Review in OPD after 2 weeks with Dr. Harjeet Bedi.
+Attendant: [RELATIVE_NAME], Mob. [PHONE]

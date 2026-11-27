@@ -1,0 +1,63 @@
+{
+  "lab": "Lifeline Pathology",
+  "report type": "Diagnostic report",
+  "patient": {
+    "name": "PSN-M8P59AM7",
+    "age": "60-69",
+    "sex": "F",
+    "phone": "[PHONE]",
+    "hospital uhid": "[MRN]"
+  },
+  "referred by": "Dr. Ramesh Srivastava",
+  "collected": "2025-11-19T09:30:00+05:30",
+  "panels": [
+    {
+      "name": "[PATIENT_NAME]",
+      "results": [
+        {
+          "test": "Haemoglobin",
+          "loinc": "718-7",
+          "value": 7.6,
+          "unit": "g/dL",
+          "range": "12.0-16.0"
+        },
+        {
+          "test": "HbA1c",
+          "loinc": "4548-4",
+          "value": 9.0,
+          "unit": "%",
+          "range": "4.0-5.6"
+        },
+        {
+          "test": "Random Blood Sugar",
+          "loinc": "2345-7",
+          "value": 97,
+          "unit": "mg/dL",
+          "range": "70-140"
+        },
+        {
+          "test": "Serum Creatinine",
+          "loinc": "2160-0",
+          "value": 3.1,
+          "unit": "mg/dL",
+          "range": "0.6-1.2"
+        },
+        {
+          "test": "Total WBC Count",
+          "loinc": "6690-2",
+          "value": 12000,
+          "unit": "/uL",
+          "range": "4000-11000"
+        },
+        {
+          "test": "Serum Sodium",
+          "loinc": "2951-2",
+          "value": 133,
+          "unit": "mmol/L",
+          "range": "135-145"
+        }
+      ]
+    }
+  ],
+  "remarks": "Sample received from [PATIENT_NAME]'s attendant (D/o [RELATIVE_NAME])."
+}

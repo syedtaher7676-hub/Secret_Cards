@@ -1,0 +1,16 @@
+{
+  "system": "Helpdesk",
+  "tickets": [
+    {
+      "id": "HD-1042",
+      "category": "billing query",
+      "meta": {
+        "raised by": {
+          "name": "[PATIENT_NAME]",
+          "callback": "[PHONE]"
+        }
+      },
+      "status": "closed"
+    }
+  ]
+}

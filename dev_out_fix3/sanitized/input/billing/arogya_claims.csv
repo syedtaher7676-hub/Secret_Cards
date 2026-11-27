@@ -1,0 +1,4 @@
+bill_no,uhid,patient_name,pmjay_id,payer_pan,policy_no,package_code,procedure,admission_date,discharge_date,amount_inr,status
+BL/26/000235,PSN-V28SV62F,[PATIENT_NAME],,[PAN],[INSURANCE_ID],SG050A,Inguinal hernia repair,10/08/2025,15/08/2025,91000,settled
+BL/26/000236,PSN-K7A0Z203,[PATIENT_NAME],[INSURANCE_ID],[PAN],,MG064A,Haemodialysis session,25/05/2026,06/06/2026,15000,pending
+BL/26/000237,PSN-94VEJ55K,[PATIENT_NAME],[INSURANCE_ID],[PAN],,SG039B,Laparoscopic cholecystectomy,25/03/2027,04/04/2027,79500,approved

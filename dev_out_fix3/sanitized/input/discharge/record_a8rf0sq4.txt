@@ -1,0 +1,24 @@
+JEEVAN JYOTI CHARITABLE HOSPITAL, BARABANKI
+DISCHARGE SUMMARY
+
+Patient Name: PSN-5ZFB92JG        Age/Sex: 50-59 Yrs/F
+UHID: [MRN]        IPD No: [MRN]
+W/o [RELATIVE_NAME]
+Address: [HOUSE], [LOCALITY], [LOCALITY], [VILLAGE], [TEHSIL], Distt. Barabanki - 225***
+Mobile: [PHONE]
+Consultant: Dr. Ramesh Srivastava (MD Medicine)
+Ward/Bed: Ward 8 (Medicine) / Bed 10
+Date of Admission: 26-04-2026
+Date of Discharge: 08-05-2026
+DOB: [DOB]
+
+Diagnosis: Urinary tract infection, site not specified (N39.0); 
+Presenting complaints: C/O fever for 8 days, generalised weakness.
+History: No K/C/O DM/HTN. No significant past history.
+Course in hospital: Patient admitted with above complaints. BP 135/67 mmHg, Pulse 105/min, Temp 97.9 F, SpO2 95%. Haemoglobin 11.0 g/dL. Random Blood Sugar 231 mg/dL. Serum Creatinine 1.5 mg/dL. Treated conservatively. [PATIENT_NAME] ki condition ab stable hai.
+
+Medications on discharge:
+ 1. Cap Doxycycline 100 mg 1-0-1 x 30 days
+
+Advice: Low salt, diabetic diet. Review in OPD after 2 weeks with Dr. Ramesh Srivastava.
+Attendant: [RELATIVE_NAME], Mob. [PHONE]

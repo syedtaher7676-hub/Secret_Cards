@@ -1,0 +1,65 @@
+{
+  "_export meta": {
+    "system": "eHospital OPD module",
+    "hospital": "District Hospital Hardoi",
+    "exported by": "opd.records.clerk",
+    "generated at": "2026-08-28T18:00:00+05:30"
+  },
+  "visits": [
+    {
+      "visit id": "OPD/26/08/00098",
+      "patient ref": "[PATIENT_NAME]",
+      "visit date": "2026-12-04",
+      "department": "Pulmonology",
+      "doctor": "Dr. Ramesh Srivastava",
+      "complaints": "7 दिन से पेट दर्द",
+      "history": "K/C/O hypothyroidism",
+      "vitals": {
+        "bp": "115/81",
+        "pulse": 74,
+        "temp f": 100.9,
+        "spo2": 96,
+        "weight kg": 39
+      },
+      "diagnosis": [
+        {
+          "code": "J18.9",
+          "display": "Pneumonia, unspecified organism"
+        },
+        {
+          "code": "B54",
+          "display": "Unspecified malaria"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Azithromycin",
+          "strength": "500 mg",
+          "frequency": "1-0-0",
+          "duration": "5 days"
+        },
+        {
+          "drug": "Paracetamol",
+          "strength": "650 mg",
+          "frequency": "1-1-1",
+          "duration": "14 days"
+        },
+        {
+          "drug": "Artesunate",
+          "strength": "100 mg",
+          "frequency": "1-0-1",
+          "duration": "7 days"
+        },
+        {
+          "drug": "Pantoprazole",
+          "strength": "40 mg",
+          "frequency": "1-0-0",
+          "duration": "5 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 115/81, raat ko neend theek se aayi. Review after 2 weeks.",
+      "address note": "C/O [RELATIVE_NAME], [LOCALITY], [LOCALITY]",
+      "reviewed by": "Dr. Ramesh Srivastava reviewed the patient."
+    }
+  ]
+}

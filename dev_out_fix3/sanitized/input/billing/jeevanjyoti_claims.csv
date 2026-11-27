@@ -1,0 +1,10 @@
+bill_no,uhid,patient_name,pmjay_id,payer_pan,policy_no,package_code,procedure,admission_date,discharge_date,amount_inr,status
+BL/26/000239,PSN-N8TZECVY,[PATIENT_NAME],[INSURANCE_ID],[PAN],,MG006A,Caesarean section,23/10/2026,29/10/2026,14000,pending
+BL/26/000240,PSN-5C9NBR6K,[PATIENT_NAME],[INSURANCE_ID],[PAN],,SG039B,Laparoscopic cholecystectomy,28/12/2026,02/01/2027,78500,pending
+BL/26/000241,PSN-RNPQVB8H,[PATIENT_NAME],[INSURANCE_ID],[PAN],,SE001A,Cataract surgery (phacoemulsification),03/01/2026,05/01/2026,101000,approved
+BL/26/000242,PSN-5ZFB92JG,[PATIENT_NAME],[INSURANCE_ID],[PAN],,SE001A,Cataract surgery (phacoemulsification),26/04/2026,08/05/2026,118500,approved
+BL/26/000243,PSN-PQZC6BS2,[PATIENT_NAME],[INSURANCE_ID],[PAN],,SG001A,Appendicectomy,06/10/2026,14/10/2026,6000,pending
+BL/26/000244,PSN-8W8YX53K,[PATIENT_NAME],[INSURANCE_ID],[PAN],,SG001A,Appendicectomy,18/12/2026,27/12/2026,54500,pending
+BL/26/000245,PSN-SHXCH8DM,[PATIENT_NAME],[INSURANCE_ID],[PAN],,SE001A,Cataract surgery (phacoemulsification),23/06/2026,27/06/2026,64500,approved
+BL/26/000246,PSN-3M9SGM6F,[PATIENT_NAME],,[PAN],[INSURANCE_ID],SG039B,Laparoscopic cholecystectomy,18/10/2026,28/10/2026,14500,approved
+BL/26/000247,PSN-8VJ15JWH,[PATIENT_NAME],[INSURANCE_ID],[PAN],,SG071A,Whipple procedure (pancreaticoduodenectomy),27/07/2026,31/07/2026,82000,pending

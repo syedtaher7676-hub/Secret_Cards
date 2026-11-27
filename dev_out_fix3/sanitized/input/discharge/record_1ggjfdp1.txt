@@ -1,0 +1,29 @@
+SANJEEVANI MULTISPECIALITY HOSPITAL, LUCKNOW
+DISCHARGE SUMMARY
+
+Patient Name: PSN-YFCCVGR4        Age/Sex: 20-39 Yrs/F
+UHID: [MRN]        IPD No: [MRN]
+W/o [RELATIVE_NAME]
+Address: [HOUSE], [LOCALITY], [LOCALITY], [VILLAGE], [TEHSIL], Distt. [DISTRICT] - [PIN]
+Mobile: [PHONE]
+ABHA No: [ABHA_NUMBER]
+Consultant: Dr. Imtiaz Ahmed (MS Surgery)
+Ward/Bed: Ward 3 (Surgery) / Bed 4
+Date of Admission: 05/03/2026
+Date of Discharge: 13/03/2026
+DOB: [DOB]
+
+Diagnosis: Typhoid fever (A01.0); Anaemia, unspecified (D64.9); 
+Presenting complaints: C/O fever for 8 days, generalised weakness.
+History: No K/C/O DM/HTN. No significant past history.
+Course in hospital: Patient admitted with above complaints. BP 120/66 mmHg, Pulse 93/min, Temp 103.1 F, SpO2 99%. Haemoglobin 8.2 g/dL. HbA1c 9.6 %. Random Blood Sugar 89 mg/dL. Treated conservatively. [PATIENT_NAME] ki condition ab stable hai.
+Procedure: Appendicectomy done on day 2.
+
+Medications on discharge:
+ 1. Inj Ceftriaxone 1 g IV x 15 days
+ 2. Tab Paracetamol 650 mg 1-1-1 x 15 days
+ 3. Tab Ferrous sulphate + Folic acid 100 mg + 0.5 mg 0-1-0 x 30 days
+ 4. Tab Pantoprazole 40 mg 1-0-0 x 15 days
+
+Advice: Low salt, diabetic diet. Review in OPD after 2 weeks with Dr. Imtiaz Ahmed.
+Attendant: [RELATIVE_NAME], Mob. [PHONE]

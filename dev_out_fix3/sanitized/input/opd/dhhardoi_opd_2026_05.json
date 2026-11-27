@@ -1,0 +1,71 @@
+{
+  "_export meta": {
+    "system": "eHospital OPD module",
+    "hospital": "District Hospital Hardoi",
+    "exported by": "opd.records.clerk",
+    "generated at": "2026-05-28T18:00:00+05:30",
+    "source path": "D:\\HIS\\exports\\opd\\[PATIENT_NAME] [MRN]\\visits 2026 05.json"
+  },
+  "visits": [
+    {
+      "visit id": "OPD/26/05/00097",
+      "patient ref": "PSN-N959ZT5P",
+      "visit date": "2026-09-27",
+      "department": "Pulmonology",
+      "doctor": "Dr. Ramesh Srivastava",
+      "complaints": "5 दिन से पेट दर्द",
+      "history": "K/C/O DM2 x 8 yrs",
+      "vitals": {
+        "bp": "107/69",
+        "pulse": 107,
+        "temp f": 99.2,
+        "spo2": 94,
+        "weight kg": 51
+      },
+      "diagnosis": [
+        {
+          "code": "J18.9",
+          "display": "Pneumonia, unspecified organism"
+        },
+        {
+          "code": "B54",
+          "display": "Unspecified malaria"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Azithromycin",
+          "strength": "500 mg",
+          "frequency": "1-0-0",
+          "duration": "7 days"
+        },
+        {
+          "drug": "Paracetamol",
+          "strength": "650 mg",
+          "frequency": "1-1-1",
+          "duration": "7 days"
+        },
+        {
+          "drug": "Artesunate",
+          "strength": "100 mg",
+          "frequency": "1-0-1",
+          "duration": "14 days"
+        },
+        {
+          "drug": "Pantoprazole",
+          "strength": "40 mg",
+          "frequency": "1-0-0",
+          "duration": "30 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 107/69, chal phir sakte hain. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "40-59/F",
+        "mobile": "[PHONE]"
+      },
+      "address note": "C/O [RELATIVE_NAME], [LOCALITY], [LOCALITY]",
+      "reviewed by": "Dr. Ramesh Srivastava reviewed the patient."
+    }
+  ]
+}

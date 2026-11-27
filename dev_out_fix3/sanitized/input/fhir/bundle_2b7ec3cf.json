@@ -1,0 +1,553 @@
+{
+  "resourceType": "Bundle",
+  "id": "a4178f30-8c0f-48fb-827e-0a87e22af01d",
+  "meta": {
+    "lastUpdated": "2026-12-27T12:00:00+05:30",
+    "profile": [
+      "https://nrces.in/ndhm/fhir/r4/StructureDefinition/DocumentBundle"
+    ],
+    "source": "#PSN-8W8YX53K"
+  },
+  "identifier": {
+    "system": "https://jeevanjyoti.hospital.example/bundles",
+    "value": "a4178f30-8c0f-48fb-827e-0a87e22af01d"
+  },
+  "type": "document",
+  "timestamp": "2026-12-27T12:00:00+05:30",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:94705638-fa7d-4d36-8941-832bea668020",
+      "resource": {
+        "resourceType": "Composition",
+        "id": "94705638-fa7d-4d36-8941-832bea668020",
+        "status": "final",
+        "type": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "373942005",
+              "display": "Discharge summary"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d",
+          "display": "PSN-8W8YX53K"
+        },
+        "encounter": {
+          "reference": "urn:uuid:d2d5b50f-3eed-4e96-9839-e20dde247375"
+        },
+        "date": "2026-12-27T12:00:00+05:30",
+        "author": [
+          {
+            "reference": "urn:uuid:72248de5-356a-45b8-8efc-868cc9087de3",
+            "display": "Dr. Vandana Kulshrestha"
+          }
+        ],
+        "title": "Discharge Summary",
+        "section": [
+          {
+            "title": "Diagnosis",
+            "entry": [
+              {
+                "reference": "urn:uuid:c4e3fcb8-a3fe-4e08-9bdc-dd663bedaa55"
+              }
+            ]
+          },
+          {
+            "title": "Medications",
+            "entry": [
+              {
+                "reference": "urn:uuid:7a4580c6-4403-4125-a7f3-5724dbc5520c"
+              },
+              {
+                "reference": "urn:uuid:0a9b344e-4f7d-460a-b879-f99aa3d31323"
+              },
+              {
+                "reference": "urn:uuid:912e43a1-d163-47d5-b835-7a9cb8ed571e"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "00ee2e36-7d77-48a8-b5f3-af6c26726c3d",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">PSN-8W8YX53K, 20-39 yrs, male, [MRN]</div>"
+        },
+        "identifier": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ]
+            },
+            "system": "https://jeevanjyoti.hospital.example/uhid",
+            "value": "PSN-8W8YX53K"
+          }
+        ],
+        "name": [
+          {
+            "text": "PSN-8W8YX53K"
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "[PHONE]",
+            "use": "mobile"
+          }
+        ],
+        "gender": "male",
+        "address": [
+          {
+            "line": [
+              "[HOUSE], [LANDMARK], [TEHSIL], Distt. [DISTRICT]"
+            ],
+            "city": "Uttar Pradesh",
+            "district": "Uttar Pradesh",
+            "state": "Uttar Pradesh",
+            "postalCode": "000***",
+            "country": "IN"
+          }
+        ],
+        "contact": [
+          {
+            "relationship": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+                    "code": "N",
+                    "display": "Next-of-Kin"
+                  }
+                ],
+                "text": "Father"
+              }
+            ],
+            "name": {
+              "text": "[RELATIVE_NAME]"
+            }
+          }
+        ],
+        "extension": [
+          {
+            "url": "https://raksha.example/fhir/StructureDefinition/mothers-name",
+            "valueString": "[RELATIVE_NAME]"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:72248de5-356a-45b8-8efc-868cc9087de3",
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "72248de5-356a-45b8-8efc-868cc9087de3",
+        "name": [
+          {
+            "text": "Dr. Vandana Kulshrestha"
+          }
+        ],
+        "qualification": [
+          {
+            "code": {
+              "text": "MD Medicine"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:0a763c31-a693-4e38-9437-2f1db9f86405",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "0a763c31-a693-4e38-9437-2f1db9f86405",
+        "name": "Jeevan Jyoti Charitable Hospital",
+        "address": [
+          {
+            "city": "Barabanki",
+            "state": "Uttar Pradesh",
+            "country": "IN"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:d2d5b50f-3eed-4e96-9839-e20dde247375",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "d2d5b50f-3eed-4e96-9839-e20dde247375",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "IMP",
+          "display": "inpatient encounter"
+        },
+        "identifier": [
+          {
+            "system": "https://jeevanjyoti.hospital.example/ipd",
+            "value": "[MRN]"
+          }
+        ],
+        "subject": {
+          "reference": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d"
+        },
+        "period": {
+          "start": "2026-12-18T08:15:00+05:30",
+          "end": "2026-12-27T12:00:00+05:30"
+        },
+        "location": [
+          {
+            "location": {
+              "display": "Ward 1 (Medicine)"
+            }
+          }
+        ],
+        "serviceProvider": {
+          "reference": "urn:uuid:0a763c31-a693-4e38-9437-2f1db9f86405"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:c4e3fcb8-a3fe-4e08-9bdc-dd663bedaa55",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "c4e3fcb8-a3fe-4e08-9bdc-dd663bedaa55",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10",
+              "code": "A01.0",
+              "display": "Typhoid fever"
+            }
+          ],
+          "text": "Typhoid fever"
+        },
+        "subject": {
+          "reference": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d"
+        },
+        "encounter": {
+          "reference": "urn:uuid:d2d5b50f-3eed-4e96-9839-e20dde247375"
+        },
+        "recordedDate": "2026-12-18"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:6aeaed59-4c92-414a-a6a5-83d582a65c5c",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "6aeaed59-4c92-414a-a6a5-83d582a65c5c",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d"
+        },
+        "effectiveDateTime": "2026-12-18T08:15:00+05:30",
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 111,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 86,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:fd6afcd6-468b-4cce-b507-b8571b0c7834",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "fd6afcd6-468b-4cce-b507-b8571b0c7834",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Haemoglobin"
+            }
+          ],
+          "text": "Haemoglobin"
+        },
+        "subject": {
+          "reference": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d"
+        },
+        "effectiveDateTime": "2026-12-18T08:15:00+05:30",
+        "valueQuantity": {
+          "value": 10.5,
+          "unit": "g/dL"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:032ef80b-20d4-4979-9547-111add3e9722",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "032ef80b-20d4-4979-9547-111add3e9722",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2345-7",
+              "display": "Random Blood Sugar"
+            }
+          ],
+          "text": "Random Blood Sugar"
+        },
+        "subject": {
+          "reference": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d"
+        },
+        "effectiveDateTime": "2026-12-18T08:15:00+05:30",
+        "valueQuantity": {
+          "value": 113,
+          "unit": "mg/dL"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:baf51966-3b59-4e1f-8429-5d1420406d3e",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "baf51966-3b59-4e1f-8429-5d1420406d3e",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Serum Creatinine"
+            }
+          ],
+          "text": "Serum Creatinine"
+        },
+        "subject": {
+          "reference": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d"
+        },
+        "effectiveDateTime": "2026-12-18T08:15:00+05:30",
+        "valueQuantity": {
+          "value": 1.5,
+          "unit": "mg/dL"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:5eaefc02-2754-488f-abc9-c8527178de7e",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "5eaefc02-2754-488f-abc9-c8527178de7e",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "777-3",
+              "display": "Platelet Count"
+            }
+          ],
+          "text": "Platelet Count"
+        },
+        "subject": {
+          "reference": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d"
+        },
+        "effectiveDateTime": "2026-12-18T08:15:00+05:30",
+        "valueQuantity": {
+          "value": 170000,
+          "unit": "/uL"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:294cbec5-eaa9-4361-8eb0-cdae715c34f5",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "294cbec5-eaa9-4361-8eb0-cdae715c34f5",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "6690-2",
+              "display": "Total WBC Count"
+            }
+          ],
+          "text": "Total WBC Count"
+        },
+        "subject": {
+          "reference": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d"
+        },
+        "effectiveDateTime": "2026-12-18T08:15:00+05:30",
+        "valueQuantity": {
+          "value": 14000,
+          "unit": "/uL"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:db796dc2-6d93-4f3a-9268-e9926d349c02",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "db796dc2-6d93-4f3a-9268-e9926d349c02",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2951-2",
+              "display": "Serum Sodium"
+            }
+          ],
+          "text": "Serum Sodium"
+        },
+        "subject": {
+          "reference": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d"
+        },
+        "effectiveDateTime": "2026-12-18T08:15:00+05:30",
+        "valueQuantity": {
+          "value": 141,
+          "unit": "mmol/L"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7a4580c6-4403-4125-a7f3-5724dbc5520c",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "7a4580c6-4403-4125-a7f3-5724dbc5520c",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Ceftriaxone 1 g"
+        },
+        "subject": {
+          "reference": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d"
+        },
+        "authoredOn": "2026-12-27",
+        "dosageInstruction": [
+          {
+            "text": "1 g BD (IV) x 5 days"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:0a9b344e-4f7d-460a-b879-f99aa3d31323",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "0a9b344e-4f7d-460a-b879-f99aa3d31323",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Paracetamol 650 mg"
+        },
+        "subject": {
+          "reference": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d"
+        },
+        "authoredOn": "2026-12-27",
+        "dosageInstruction": [
+          {
+            "text": "650 mg SOS (1-1-1) if fever"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:912e43a1-d163-47d5-b835-7a9cb8ed571e",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "912e43a1-d163-47d5-b835-7a9cb8ed571e",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Pantoprazole 40 mg"
+        },
+        "subject": {
+          "reference": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d"
+        },
+        "authoredOn": "2026-12-27",
+        "dosageInstruction": [
+          {
+            "text": "40 mg OD (1-0-0) before breakfast"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:dd501baf-7e14-439b-be51-6312a9663cb7",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "dd501baf-7e14-439b-be51-6312a9663cb7",
+        "status": "current",
+        "type": {
+          "text": "Referral letter"
+        },
+        "subject": {
+          "reference": "urn:uuid:00ee2e36-7d77-48a8-b5f3-af6c26726c3d"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "language": "en",
+              "data": "UmVmZXJyYWw6IFtQQVRJRU5UX05BTUVdIChbTVJOXSksIG1vYmlsZSBbUEhPTkVdLCByZWZlcnJlZCBmb3IgZm9sbG93LXVwIG9mIFR5cGhvaWQgZmV2ZXIu",
+              "title": "Referral letter"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

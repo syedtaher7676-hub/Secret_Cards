@@ -1,0 +1,119 @@
+{
+  "_export meta": {
+    "system": "eHospital OPD module",
+    "hospital": "Jeevan Jyoti Charitable Hospital",
+    "exported by": "opd.records.clerk",
+    "generated at": "2026-06-28T18:00:00+05:30",
+    "source path": "D:\\HIS\\exports\\opd\\[PATIENT_NAME] [MRN]\\visits 2026 06.json"
+  },
+  "visits": [
+    {
+      "visit id": "OPD/26/06/00124",
+      "patient ref": "PSN-195QVHQN",
+      "visit date": "02-10-2026",
+      "department": "Pulmonology",
+      "doctor": "Dr. Harjeet Bedi",
+      "complaints": "pet mein dard 3 din se",
+      "history": "K/C/O HTN on treatment",
+      "vitals": {
+        "bp": "118/81",
+        "pulse": 68,
+        "temp f": 98.3,
+        "spo2": 97,
+        "weight kg": 22
+      },
+      "diagnosis": [
+        {
+          "code": "A15.0",
+          "display": "Tuberculosis of lung"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Rifampicin + Isoniazid",
+          "strength": "450 mg + 300 mg",
+          "frequency": "1-0-0",
+          "duration": "14 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 118/81, BP abhi bhi high hai. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "20-39/F",
+        "mobile": "[PHONE]"
+      }
+    },
+    {
+      "visit id": "OPD/26/06/00125",
+      "patient ref": "PSN-RNPQVB8H",
+      "visit date": "26-02-2026",
+      "department": "Medicine",
+      "doctor": "Dr. Ramesh Srivastava",
+      "complaints": "kamzori 9 hafte se",
+      "history": "K/C/O hypothyroidism",
+      "vitals": {
+        "bp": "113/82",
+        "pulse": 113,
+        "temp f": 97.9,
+        "spo2": 98,
+        "weight kg": 61
+      },
+      "diagnosis": [
+        {
+          "code": "E03.9",
+          "display": "Hypothyroidism, unspecified"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Levothyroxine",
+          "strength": "50 mcg",
+          "frequency": "1-0-0",
+          "duration": "30 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 113/82, khana kam kha rahe hain. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "20-39/F",
+        "mobile": "[PHONE]"
+      }
+    },
+    {
+      "visit id": "OPD/26/06/00126",
+      "patient ref": "PSN-VQP7N4P1",
+      "visit date": "02-08-2026",
+      "department": "Medicine",
+      "doctor": "Dr. Vandana Kulshrestha",
+      "complaints": "khansi 3 hafte se",
+      "history": "K/C/O DM2 x 5 yrs",
+      "vitals": {
+        "bp": "126/72",
+        "pulse": 72,
+        "temp f": 101.8,
+        "spo2": 96,
+        "weight kg": 10
+      },
+      "diagnosis": [
+        {
+          "code": "A97.9",
+          "display": "Dengue, unspecified"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Paracetamol",
+          "strength": "650 mg",
+          "frequency": "1-1-1",
+          "duration": "7 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 126/72, raat ko neend theek se aayi. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "60-79/M",
+        "mobile": "[PHONE]"
+      }
+    }
+  ]
+}

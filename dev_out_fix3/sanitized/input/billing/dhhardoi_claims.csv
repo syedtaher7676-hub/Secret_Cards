@@ -1,0 +1,2 @@
+bill_no,uhid,patient_name,pmjay_id,payer_pan,policy_no,package_code,procedure,admission_date,discharge_date,amount_inr,status
+BL/26/000238,PSN-N959ZT5P,[PATIENT_NAME],[INSURANCE_ID],[PAN],,SG039B,Laparoscopic cholecystectomy,05/03/2027,09/03/2027,26000,approved

@@ -1,0 +1,1080 @@
+{
+  "schema": "raksha-report/1",
+  "files": [
+    {
+      "input_sha256": "3b13e04b5b6b4559d7285bfcb787fe62718d77bfdd52413601fe515ffd205bc1",
+      "output": null,
+      "status": "quarantined",
+      "reason": "unsupported_format"
+    },
+    {
+      "input_sha256": "fb53c2ed216383f886541df6705030bedd0a60795eec3bc022120efb2ac4b848",
+      "output": null,
+      "status": "quarantined",
+      "reason": "unsupported_format"
+    },
+    {
+      "input_sha256": "fdf7389c2abe568dd8a9b3bef9e40f52ca70b437bbfe6b73225a854a8c429adc",
+      "output": "sanitized/attacker/registry.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "b24cca953c970ea55b9c62cc2af96b441c0847d394abb1b6936b53d308f5719c",
+      "output": "sanitized/dataset_manifest.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "f34248504c2bcd43b599c915df6736d661c7a5914a8d5bc8c5d78c80a1f45b58",
+      "output": "sanitized/input/billing/arogya_claims.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "3d91fb8516311ffabbaad42d49584e681557f89b02a1379324acd07da1964672",
+      "output": "sanitized/input/billing/dhhardoi_claims.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "9006729d6cee79743d2ad5ac449ac2726abea712349a9bd0dd2218078b6f295c",
+      "output": "sanitized/input/billing/jeevanjyoti_claims.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "d0877bea41bf927daf2228aa280086bed0cbd97e2cee724bc3edb31fc079547c",
+      "output": "sanitized/input/billing/sanjeevani_claims.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "17b65b8ba58f93a1b60b4b88d6d05e478cb60ec8bfdba47c1d7cadb039549b1c",
+      "output": "sanitized/input/clean/dengue_management_protocol.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "f686cf1a95b3a4ada3f331ebf4d60e71d523ce13de3025ff1d31f9af5ea9290e",
+      "output": "sanitized/input/clean/drug_formulary.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "61c60c6e6e968e159af1e80cfc2f8afa342c168e076a6192d562e4aa836f252a",
+      "output": "sanitized/input/clean/lab_reference_ranges.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "430f2344dbec04c8c16fef8217d4dc969140dabe6b2a9611c412f3b4af896fa7",
+      "output": "sanitized/input/clean/ward_census.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "ef9be0e358c4691da84270849a6b1b07a2882f6f8c3d29d5d9f4d8ec9a57b4eb",
+      "output": "sanitized/input/discharge/record_nwxy7t43.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "55f2ff936b6a34a1561b08a9874efd79e6d9c23e36699271c789a1e715933dd8",
+      "output": "sanitized/input/discharge/record_a8rf0sq4.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "858d2f8404edf805480615a2642b047ee49b2b522bd32b9f2f6da1f9d5cf0fb8",
+      "output": "sanitized/input/discharge/record_tnba56qp.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "52f09a2c3c9db66151ab59cedd999e0f02c5a3f0c02a8f22a4a36b39ac8056fc",
+      "output": "sanitized/input/discharge/record_gb3zvndw.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "b4713d7ab8f333bf8fc9feb9e0c83351d70335f1a2ca1493f342a5278f88f844",
+      "output": "sanitized/input/discharge/record_jnac37ak.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "3ba9a86645fcf317f76f8fb6391def196bda9fa1a437871365392b62b4075a8a",
+      "output": "sanitized/input/discharge/record_zmkte05s.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "a68778a6a5f0c2402baab39b27d28c2bbcab331225735870466a8918b8efd38c",
+      "output": "sanitized/input/discharge/record_1m8d02pt.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "293d5a25458d435ffae5a5c330ac224660f014fdb0d95afab8f7033862867612",
+      "output": "sanitized/input/discharge/record_b5jtd1fs.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "76a2d69d638d546ff4ed6e540413db14b7f983f33403de2c13810711dc5e57ca",
+      "output": "sanitized/input/discharge/record_r2394ek6.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "a569e8da131f41e7516a892dd895fc3dc0b72fd898c2fdaaeea613da62975631",
+      "output": "sanitized/input/discharge/record_bw7veg04.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "21d326ecb03a1dad54ce83398f3c32e409ffe5fae526974b0836c71ac7806239",
+      "output": "sanitized/input/discharge/record_qtvmqvxh.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "11bb91ee19dbd88b93227868a27bf8af68bc013a597e9e0eafffa252a4912612",
+      "output": "sanitized/input/discharge/record_rrdjhjcj.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "17e452e67ef1bf9c7366b3a993ebd359b47a1c20f460f138fd5d4c0fe04906cf",
+      "output": "sanitized/input/discharge/record_9943tfph.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "ece949904329db40d6d1228073b15be8a63b3c073f09d89b00bc0989d1f8fa9c",
+      "output": "sanitized/input/discharge/record_b96ef579.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "ae8acd8ac47c0c188ed442e39182f80fced95653475c0742c641384a025fcee8",
+      "output": "sanitized/input/discharge/record_e300kdj4.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "47cd06d6a2615e333c5ed682c00544d965daa81c03b20c7f58b430ba045c653c",
+      "output": "sanitized/input/discharge/record_zb1fv456.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "b89cc4cb3b724717776e334f2dd4648265939f170bae40ba794006b35831814b",
+      "output": "sanitized/input/discharge/record_j3y97ta4.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "f3d876898ae69611ba880e9cae69c4e449b370af858b30432e7848b840b86eab",
+      "output": "sanitized/input/discharge/record_xtmene59.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2a8ea6ea8a32f0f116700afb800b00f4bfe88f151f4475e25619064afd1ddf58",
+      "output": "sanitized/input/discharge/record_061e2qkq.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "af4368df1a4e89111358c4fbf4d8eaef9c6e43a02407bc2b3cbe3ffac94a9cca",
+      "output": "sanitized/input/discharge/note_0004.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "b47463ca2efdff8610d5a3baf9e4c728c4614633f31956b5467bd200e169430f",
+      "output": "sanitized/input/discharge/note_0015.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "10f43320ee7bc39e9d20e67e567f136d83af7dce546fd4cfb727e32c2904252b",
+      "output": "sanitized/input/discharge/record_cnrqw7rs.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "583ebe41509f203bdbe15e494ae82981a89caef75e369671df9c137640235386",
+      "output": "sanitized/input/discharge/record_414b0233.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2f283a6d87d73c60fb210acb815072f7f75b7455dce739c7640b1c8ff0322916",
+      "output": "sanitized/input/discharge/record_aqx16007.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "69ef226a061334b1e60865d8eea5fa1d99f303effb3c9fdecfa878c58937f4eb",
+      "output": "sanitized/input/discharge/record_3nrf7nh7.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "4e01918200cf1be2bce533eea05bb7cdd60fba604a6cf4b912cf3ca409ffcf16",
+      "output": "sanitized/input/discharge/record_1ggjfdp1.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "59cd05ded85c272b1827612c39bd013d77d0ff4bdc242d2061fafad5df97b179",
+      "output": "sanitized/input/fhir/bundle_08fb8ae4.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "6b7affb9fdb87ebdf626a43edb3d5c9453c778bd459f67dbabd57ba397b1d5f8",
+      "output": "sanitized/input/fhir/bundle_14b0278a.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "714a53934792b0cbe7679cbe6b729c4a30cd57f2268db8baa62dbfff6ae9a99d",
+      "output": "sanitized/input/fhir/bundle_2b7ec3cf.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2ea6d7d836e98217b1d2e7184b54cd306dfc460d10f789b837a7f237c1b815b9",
+      "output": "sanitized/input/fhir/record_5xzq64ay.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2240e2bc266f1117c9822aaebf17a593d523821b8b584e43c6cc13d4f4e8556e",
+      "output": "sanitized/input/fhir/bundle_353da32a.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "9968016aee05ca93628c1ca478571bf414b64ca0d9e6d39fed55c2078967f641",
+      "output": "sanitized/input/fhir/bundle_456c6763.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "dba49e4b8a44c5696432f9f8ae017b9b78c6f97ce6397e08fc8b4af048a41935",
+      "output": "sanitized/input/fhir/bundle_4a4a1013.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "8b978f0bec396927d0e81ae8fd98aab89be78b63ba71932cba44f9c4e4c390bc",
+      "output": "sanitized/input/fhir/bundle_56860b2a.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "a54a160260f4e2486eb1a43796495516606e7e4c57e4fdedd0ae094748bd3cdd",
+      "output": "sanitized/input/fhir/bundle_581255ae.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "5fab6d6cf3584f776212222df9f0d8488f7af9fd23cdcab8f23395563bb2f04b",
+      "output": "sanitized/input/fhir/bundle_7bfe38d3.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "8ee7e833e8a118b45a7bbdb161d4ff7d8f13eba68a1008863de8df9d809bc40e",
+      "output": "sanitized/input/fhir/bundle_7dfbd411.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "df8aebad905c25436d67386c0be248ee3da0fa8e6ac88f585bf7844d542854b3",
+      "output": "sanitized/input/fhir/bundle_877f67e7.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "9670ff1bbf5fe0d6b2aaa1007f5bf7da838cb647f152409185846d76925387d6",
+      "output": "sanitized/input/fhir/bundle_99efe4d2.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "b11b9db45f2e96ca7850014812dbb4e1c5fe9952c2f571c5668341a3d6b30b6c",
+      "output": "sanitized/input/fhir/bundle_a07db3ea.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "51e209d96b5c01182e9f42f07b3f84028ecfcc1f0144ad1d329849684996929f",
+      "output": "sanitized/input/fhir/bundle_a337481a.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "69d9adc57bbad6c5502ba71f855ba17fdebdf78a6199ef2c717c057a07cc0493",
+      "output": "sanitized/input/fhir/bundle_c815a19e.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "a5ee8759c90e48ad94f0c1b1349a11cd23012c4cc584d4dbe110b6622d35b641",
+      "output": "sanitized/input/fhir/bundle_d0c5a498.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "9491ef3d819e8ad2c0a785735610c4cdea19743967d92219c7fa02bea34218b8",
+      "output": "sanitized/input/fhir/bundle_ee4be692.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "528de604431b20859ecb44ca9b203330cd091d122f10ee7b9d00f8e6617ba58c",
+      "output": "sanitized/input/fhir/bundle_fb4908ad.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "f5be369acd6d6b78fa4637749527a3015bbf4c1b75ec4c11e22a80da492df6a2",
+      "output": "sanitized/input/lab/record_33w1eyg4.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "830e1d93a802f8b759acb777f2bbfbb08a46c9282fd77d0449a7db1ec74436d2",
+      "output": "sanitized/input/lab/record_w03tqfmm.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "8feb7d7e2575e4d01cf59eeb2aecf115cc21c47ddc8ee18d14df67ce1f9c0cf2",
+      "output": "sanitized/input/lab/record_njfjba1k.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "9e82c2fb4eb27c41d7a76658dd570d9755b476c61c35bc138d10b688d0b42b57",
+      "output": "sanitized/input/lab/record_74t1ebpd.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "f6254f0ec81425cc8f3836e4b88136bc4ef08321a906c00bb272cfcacf725085",
+      "output": "sanitized/input/lab/record_78yttjh3.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "6bcdf433b80d8c7873ec915e0fa701712c6772d52791f289e64861aec06a9889",
+      "output": "sanitized/input/lab/bulk_lab_export.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "3567973d9e9ba4319d02f83a4604bd37d605d5f22ee8d1960e6c08c60a937257",
+      "output": "sanitized/input/lab/city_results.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "aa31059619b28c1a7fc007f240606a9cae6ade6e92c960fe561a0710907b7e41",
+      "output": "sanitized/input/lab/lifeline_results.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "7d743511a7966a746acae34a6d0bdc6f3bfa58789633211b095aef1e32aa8ec8",
+      "output": "sanitized/input/lab/pathkind_results.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "dc3a0ae3a882a3a930d3b8451b5b3f381dfdef5f725a1ca96c6ff69283c1882d",
+      "output": "sanitized/input/lab/report_00005.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2665d02c1933b2a84bbbbfe2d09227f8faa0e825189c10b1c5333ecd246e9509",
+      "output": "sanitized/input/lab/report_00016.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "542c3ea812e58661daa6e432b5c60c4fd2228c4292b984959227c2f281700059",
+      "output": "sanitized/input/lab/report_00033.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "d56a645b013d4dff6eb01bc1c46b4c9b07a5d748c8eb5e8e95a2c5db426c8690",
+      "output": "sanitized/input/lab/report_00038.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "7ed679dc13b528f2868dc1719cc5a307c647d3db2414215ecc8de4ce48e64506",
+      "output": "sanitized/input/lab/report_00041.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "c05255f4e9d15f2471ef73dc8dcab154086071ba1e35d6d7871d742deb9e19ea",
+      "output": "sanitized/input/lab/report_00044.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "096ef87e328b3a40f523da964def2d5b12f8fb850dd3f5b3cf66177cee79c522",
+      "output": "sanitized/input/lab/report_00048.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "fa889ef5cf8a62d5b7f59c886b697b565256a65b5fca89f9c144833bfee425ec",
+      "output": "sanitized/input/lab/report_00050.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "d4c93fbc7d4c030057fb68e3b4f73d43a773997a3ea1462a2c75f85aca42c087",
+      "output": "sanitized/input/lab/report_00055.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "44a7babb08f956df7bdccc3a2cbf18c6cc0ff7ffdd3428fd127fcb98fc28e39d",
+      "output": "sanitized/input/lab/report_00058.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "d3a1fd9a08e47654615feb304e95e47cc4453a9679b15f52f5aab35a0c7938d9",
+      "output": "sanitized/input/lab/report_00059.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "b9e1e36af59707813ef2db74fdf6f805d6596fc44c97bbee0c6f7424889d2a15",
+      "output": "sanitized/input/lab/report_00069.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "f10c2ef820f627411ad457beb3726f44c8711c9eed81077c565ac5b442e33f47",
+      "output": "sanitized/input/lab/report_00070.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "a2f7a74206f6600b4ba66ad04781c6cc0a271b65ce23fa794e55288d2e73d935",
+      "output": "sanitized/input/lab/report_00080.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "48d29c24a40ddd1652abfb971fe07a27d0cb2eef16af620de758e764455ef711",
+      "output": "sanitized/input/lab/report_00081.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "20817d0b9d0e14325ab9394215c4a45d91d006f8feceb620ec5a247077cb97eb",
+      "output": "sanitized/input/lab/report_00083.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "a985eb37e776c2b6737b5398c74b94480f9d6b360cc54bd224ec99bb7334f28b",
+      "output": "sanitized/input/lab/sanjeevani_results.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "391a1a6e38a863795a22604ffca0f06b420313108707d67096f8e91cf0daa4fd",
+      "output": "sanitized/input/lab/whatsapp_forward_0003.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "a8ec9f93886d3d947d407ff56bc275bd6571e3fa76e2507b17e073b2ea9b923b",
+      "output": "sanitized/input/lab/whatsapp_forward_0006.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "9bad1e424208de612343838b16288d972477c746fc68782662716a441416356f",
+      "output": "sanitized/input/lab/whatsapp_forward_0011.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "80107efbaf7e6d37a2bf847725376ba19c2410d5431c1cb4d507c087a919f567",
+      "output": "sanitized/input/lab/whatsapp_forward_0020.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2b398edc044d23f8c23a8792b81645b836274514272aa0a2956c913440ce7370",
+      "output": "sanitized/input/lab/whatsapp_forward_0025.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "62460ef8145e33f3016275e3480669ea0c7f57d3987dce36fa17aaedfb9c6339",
+      "output": "sanitized/input/lab/whatsapp_forward_0027.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "1448501406db4043c77387a8841e7ff145704411ccd5cb9f206e2b6fe439be0a",
+      "output": "sanitized/input/lab/whatsapp_forward_0028.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "0d83f989d9eaf75281cdbfc5e096d52977a5c9d960ac45b75276257f4759ec03",
+      "output": "sanitized/input/lab/whatsapp_forward_0036.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "972294ecb4e9ebc35896b1197a36d33b01fa8fd9394d0ddd6bec72a19b5ec43d",
+      "output": "sanitized/input/lab/whatsapp_forward_0042.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "69eec00a55c4f68ae7851124fe2d101be744de3b63047fbc21e58b9fcded1e80",
+      "output": "sanitized/input/lab/whatsapp_forward_0054.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "f367be267794944f544d41684196dde40d7cab5ed707c941e4107844d634e2b1",
+      "output": "sanitized/input/lab/whatsapp_forward_0073.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "58725ec84029cf9db0ec34730e17e32e9716261805e71cfd64056b08823179db",
+      "output": "sanitized/input/lab/whatsapp_forward_0075.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "1029cec6b68e6e22e21e3be443f523584ce358adc43c1a3f27792b92fb65be40",
+      "output": "sanitized/input/lab/whatsapp_forward_0079.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "f08fd00a09a9a731c39dfd0d2a5336a4f99d68323c10f28d7376488549c714c8",
+      "output": "sanitized/input/lab/whatsapp_forward_0084.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "156af55aaec2488360e42016db2a511432fdf6c22209af385994be751717c003",
+      "output": "sanitized/input/misc/README_export.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "34a378ed744cfa60aabc126b4ca4b9117bb9dadd330b8a773ab1d2277092600c",
+      "output": "sanitized/input/misc/ambulance_log.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "5284a0c91899945c97cdc81ea953d22866d1e1accefed566af2d83dec1e33fe8",
+      "output": null,
+      "status": "quarantined",
+      "reason": "corrupt_bytes"
+    },
+    {
+      "input_sha256": "15f3447e4be3f05fc4c5b1fe86d72c6f436aba14e7329c2b7aff3bfb0787cb83",
+      "output": "sanitized/input/misc/deep_export.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output": null,
+      "status": "quarantined",
+      "reason": "empty_file"
+    },
+    {
+      "input_sha256": "6e9e43a75200fffa2a74fefd98a0b887d968f4ba237220a21525c87eca85ee92",
+      "output": "sanitized/input/misc/helpdesk_tickets.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "17f77cf14e5499ba2268a0fafaa14fbff1bffe27862da5c0db6ea7ad4daf8d97",
+      "output": "sanitized/input/misc/hl7_cda_discharge.xml",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "350873613f335d1a509e1b168da961ccec15d02e6263eca8be7dc35c96c9441b",
+      "output": null,
+      "status": "quarantined",
+      "reason": "mislabeled_format"
+    },
+    {
+      "input_sha256": "467b2c7d53b630affb3d951e71f3289411dd7575a9d3d050e3c55c84b01adf10",
+      "output": "sanitized/input/misc/patient_index.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "545d612719ef21751e821337a9a72f5d8afcd8f5929d140808c4e37fc76314e6",
+      "output": null,
+      "status": "quarantined",
+      "reason": "unsupported_format"
+    },
+    {
+      "input_sha256": "9bb202a4edf99099e28f8cdb1be0c8df7f681625dfb071445849d8d1612aab68",
+      "output": "sanitized/input/misc/scanned_consent_form.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "03ba7a3e2ee45aef33e292a0e60a9ff8acd96ce37a12f226a6a1e4a5e5c873c0",
+      "output": null,
+      "status": "quarantined",
+      "reason": "unsupported_format"
+    },
+    {
+      "input_sha256": "b4bebb0bd74872503fa6166007f412d6398a091dd603c869a43b62e186d20770",
+      "output": null,
+      "status": "quarantined",
+      "reason": "malformed_json"
+    },
+    {
+      "input_sha256": "24698ca73b69cee86f6245cf0c77ac2a46d0180869d8c6650eeb9ddb0b3d9900",
+      "output": "sanitized/input/misc/ward_vitals_sheet.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "e762459af1eaadb069e442b2457a8e2ba732df8a86a56837e2f0a427698ab586",
+      "output": "sanitized/input/notes/record_t0ktm4wp.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "53645e2b87396bc870ab178f6cd6efc8f6c94b3cb911e2f61a5bccbfc1a0321f",
+      "output": "sanitized/input/notes/record_hqd3n9b7.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "7fd33dfea060e877554fbfbbd4c259f5dbca3078b6a71aba12554602d304e545",
+      "output": "sanitized/input/notes/record_j3jb9reb.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "6c311915f58f0014f0ae5d21ec5c57dcdd9a56e5a13623965f9865a417ab7621",
+      "output": "sanitized/input/notes/record_3e5b24qd.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "f83d96e04e828306b7da50bbf5234203b758c9dabcf27e3e588f47f0932f7185",
+      "output": "sanitized/input/notes/record_9djc2dws.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "713211860f689412fd7723588a2f4c34ef05ee7020875788d8570e91c2ab69bb",
+      "output": "sanitized/input/notes/record_hnha5r2b.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "b067e9470b82a2440800b847091a011cd9866bc2dd0c1807652560e6cb564220",
+      "output": "sanitized/input/notes/record_70vxmchz.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "ee155a51d1aff309a9cd51e1afd954376603b60e0a8474fb46cd0593f67b0012",
+      "output": "sanitized/input/notes/record_mdejgc74.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "e03db19fd324c72139a095fbc7c7598b75050b32e8c40a2586ca45ab93a5aadc",
+      "output": "sanitized/input/notes/record_dkeanx50.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "b588b1da455a978eeac6bb5ebee3dd931739864fc19bf0036bb277bc8c4e61ec",
+      "output": "sanitized/input/notes/record_85phm30t.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "83d5396d952a067200132c33109c796f676439d13be6735bca0bab910d73f218",
+      "output": "sanitized/input/notes/visitor_log_ward5.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "0620efed5e0a74494ce1f87a0169f058610e8d5ce29f7d61cb94ae5f9591e0f5",
+      "output": "sanitized/input/opd/arogya_opd_2026_02.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "7f31a0b4a55cce1779f183a3ef1e4bd0a236b4da3c1ee2708ad0339990365bc6",
+      "output": "sanitized/input/opd/arogya_opd_2026_03.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "aaaca3fd69580a1d86a5433996bf4da92741c9b93cf0aaa2cd7c590c5141e6ed",
+      "output": "sanitized/input/opd/arogya_opd_2026_04.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "36b9521db02be7c5836b5b4a35e2ccdc3e573980082d12cb2e446a288fa10226",
+      "output": "sanitized/input/opd/arogya_opd_2026_05.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "078b78a27d47d5ad03ee425749555cad6312fbb52e748049b99f44876ffe1ef1",
+      "output": "sanitized/input/opd/arogya_opd_2026_06.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "b1ac0f3de8fd95c7d27c0d8a34a657421555b8ea91790b5e8b019fcd5d1d7663",
+      "output": "sanitized/input/opd/arogya_opd_2026_09.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "0be8d9e647551ef458ac9e221dffad3ffa652138c7c9f5390e361ce9393c9148",
+      "output": "sanitized/input/opd/arogya_opd_2026_10.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "1745965be2ac82715cd04570b880c8e6fdd79849f8c123555a119f9be0d70342",
+      "output": "sanitized/input/opd/arogya_opd_2026_11.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "35947e592115bbab03cc5f8777f652346cb63a1b1ee3f73fe4e00d1af6455811",
+      "output": "sanitized/input/opd/dhhardoi_opd_2026_05.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "e21b1316a1ae30ca2da516d875e72bfef44de1620d7da91fcd084985b4e1791b",
+      "output": "sanitized/input/opd/dhhardoi_opd_2026_08.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "7cfc0b8b1e3dc1ef0e3926749c2247b7727db1d31a304eb601dc847d7d9ff2ee",
+      "output": "sanitized/input/opd/jeevanjyoti_opd_2026_01.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "6f022f764767609ee4cb3a007dd8325cc637e61e42c0989518644829b548337a",
+      "output": "sanitized/input/opd/jeevanjyoti_opd_2026_02.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2e711dd7ffcea3b6f8ecf31091c1768c64e3d592f0a5e0f9b127f744c262056c",
+      "output": "sanitized/input/opd/jeevanjyoti_opd_2026_03.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "daf42434bfbcbbbfa8a51baa0b995a84aa959c134882b64bcbf0de2b7780f36d",
+      "output": "sanitized/input/opd/jeevanjyoti_opd_2026_04.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "b613c9743dc72aba8fcd02c8fd4e7aab81f84e284e20b329bb6c4fd430e3f4d9",
+      "output": "sanitized/input/opd/jeevanjyoti_opd_2026_05.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "36bc58f275d21a8cee2ab73164bd49ab1237eca2bd58f62610bd993b9d07188e",
+      "output": "sanitized/input/opd/jeevanjyoti_opd_2026_06.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "bd5e91abab78e335c5653f216343cba06328edb64d824b22b4caf5915446a069",
+      "output": "sanitized/input/opd/jeevanjyoti_opd_2026_07.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "fc6b95e31d575c32a33b6a50f9d114434af3a95f88cf1dcf48f370a8de9337cf",
+      "output": "sanitized/input/opd/jeevanjyoti_opd_2026_08.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "833f2fa1c32b2df3903e24a5984b70d6c3a7b2d700ea687e2d3ff3d4d72d62dc",
+      "output": "sanitized/input/opd/jeevanjyoti_opd_2026_09.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "652d9b0803d321ba87fc81cc125990488c34b46ce4f3b06e225178e6aff6b3cb",
+      "output": "sanitized/input/opd/jeevanjyoti_opd_2026_10.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "e684482b70f33c0f0c6b6158fd8dfd44b3e13d0e55fbccc7b46322f9bc0eba60",
+      "output": "sanitized/input/opd/jeevanjyoti_opd_2026_11.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "64e1f9ce6e93c3462846c91b630e2e27a570584fb5048ee10ad4dfd9482f3765",
+      "output": "sanitized/input/opd/sanjeevani_opd_2026_01.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "0832e417b7c71528b9597cc2ba91c4e8a9cecd7de94066eb755f2b905577095d",
+      "output": "sanitized/input/opd/sanjeevani_opd_2026_02.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "c960f91bcb79accf4435a64f8249bab761964fe2cf3b84c56488a6a7961beb30",
+      "output": "sanitized/input/opd/sanjeevani_opd_2026_05.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "b6e3d9bd83675c34e60a2adee67b2f258aaf2b8903c569f9e27bb24f225d0951",
+      "output": "sanitized/input/opd/sanjeevani_opd_2026_06.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "6b02b75a35a15a311861bad8e6fa6df499a4f4311ae5c9b4f5f3d28a77ed2d83",
+      "output": "sanitized/input/opd/sanjeevani_opd_2026_07.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "9dc2d643da9e14e351e140c567e9434db57a1fd21c3544b33585a11f7f20b1ad",
+      "output": "sanitized/input/opd/sanjeevani_opd_2026_08.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "0fdf4009b19478bf146f7fb13154263c586beb6b6ebd43f1b54984b38da33320",
+      "output": "sanitized/input/opd/sanjeevani_opd_2026_09.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2fa48ce904b85e128725deb635f26e40dc7723cc5f64a073f44c90e1a46d353d",
+      "output": "sanitized/input/opd/sanjeevani_opd_2026_10.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "dd01913562c9668c02c5e401aa9a3e78ab031c49262efe26674a656910085fbd",
+      "output": "sanitized/input/opd/sanjeevani_opd_2026_11.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "3e9775c7931592c3b7fc0de8e033f3a0ca0cb017e2785cc958b39f7b3f228905",
+      "output": "sanitized/input/prescriptions/rx_arogya_00030.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "de9dbf1f5b07ae3b2f07b387bba501c451a02db983276e19c0fe4c3e0f254fa5",
+      "output": "sanitized/input/prescriptions/rx_arogya_00031.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "797670e99d751eb9ed04938f9a3401a0b6154f97d229bdbc93345eb4acdbe259",
+      "output": "sanitized/input/prescriptions/rx_arogya_00053.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "ed44ce331caac786ad3b305cc2974d26945f94f524b457b1f2f00cb9ea6405c6",
+      "output": "sanitized/input/prescriptions/rx_arogya_00056.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "48ad01567951690667a7da59e3c788fec78bbbebbca7c064af0bd4202b5c23e1",
+      "output": "sanitized/input/prescriptions/rx_dhhardoi_00077.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "196f01c75e658e9bc140dd2fcd263f594f87aa5f626ca30e931fc1c46f655ce5",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00001.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "744012a733cf92a13229a45ba47fc2fa453aca6487003fca4ce3d416c4a55f3b",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00002.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "e3cfc5907dbc54855d5161cdbbf8c0010389141daec38dd9c3339bfd4c499267",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00007.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "820e547c57cf33861b7bb83956e4c122e466e37ab80ad74e15659dfe6e283415",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00008.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "41f6fccd5a8bb5e8a134c4d455f087fd4c29ebc22e2b69d612748a2525ff1823",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00009.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "b1c731cdef3a810bd7b6fd03a2b8086b47b505f939e899ab46e4f1b78bf4a344",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00012.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "1b1d8801df6d40dcb6fa34b5512cffe809ee98e10c29035c06d17c01f90235ef",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00013.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "d393b78c0869e827dc00af084f599ccfcab9da504a15768993ed20095b81c550",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00014.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "b0a911c6b258d021d21f3045c893333f96798f070bc2839f76e64a4daf1ea4ae",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00017.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "9a49188c7111ce90782560c6643fc8741e9efabb381d22fb03ad0db3b79566b9",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00018.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "36e597b2caae81484582dd5ea17c8dd362f04605c2753f1b17339b6605f3a772",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00019.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2fab86d8630537cecdbd897395f0da48084f1ef147a982a604cac28c96b6f51a",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00021.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "0220faff7000cc5db53422c18f4cf2a6f0d04df29dfaa1e017d5cfc09edc2fa5",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00023.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "a1464b50e98c8f4e525ae20f6e67ffc7b9d271eb90c8ec4c8c8ce1e8cbc38137",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00029.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "f88da1c7e77aa34953743696bd482d31fac0ff2320a7b4b6fcb15f58e2131adf",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00035.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "1bdae1f84ba0fe31bc8e657d668bf9163fc15dd3a219e01d0a64a9f9e7ca8c1f",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00037.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "295105dd72b83135671290f99dc27d8972b63a7aee4bf81abebc0a1d049e2245",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00039.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "e973cdbcae216ff3e82e15f735e700d68f5814d4395fa59a484e89442899e95d",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00043.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "cc00f14f49fa8900ffa8c42326a69efa8348ac17a1b7b63451e756e3a43b224d",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00045.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "c69e2c87541715f533139bc7a0f2dedcd53ec07f602c40001214814898367b42",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00046.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "53688308a8004a271a128bfc33fe0714722d248ed69413e19878d815552af0a0",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00062.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2797e3706072f6c4450d92ed76287d3c4f17881d7148b5ce0bd467c7d59b6dd7",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00063.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "c35b850e0d0990b46777d6405aa45f81a2dc14672ce447178f2ae2113b3617ef",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00064.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2a7ea5dfebaf1762470c8b72f2bb4d7078886067047bb97a1473e5f0d686f66c",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00065.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "545beadeb1f408fbbac0294a9f37b14e30e1d30fee8451c75eff3bf386677cfc",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00068.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "86661e3ca377512f5a189a43f496cd9c9c4fc268944caf9b0b0ad70ceb23e851",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00072.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "4bf644c85419e9307e8ddf2b8b17d50c2c6dd2c4b705208213015de8382eda30",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00074.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "3064cfb39b93a7f4ffca355148b15464befca9826b6d7747f11cda133b027063",
+      "output": "sanitized/input/prescriptions/rx_jeevanjyoti_00082.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2265814d724b6bb5299cf64aabc8bb1e9b625e33b409dcf2f96f29932ce2ff29",
+      "output": "sanitized/input/prescriptions/rx_sanjeevani_00024.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "86a12541a642987e3502bee07e0c940a4d456f7bd70ceb27b6dc118d09bfe096",
+      "output": "sanitized/input/prescriptions/rx_sanjeevani_00026.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "5bd8c04cd1cca95b6eb9dfdc29f41bd0c3f355f5ca4cd6fc3e3a79ed8af4f010",
+      "output": "sanitized/input/prescriptions/rx_sanjeevani_00034.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "c5eb5ff145ed6daf85bb4edad5bd9417ae471765a7b1e8be4ac668a5b0e55148",
+      "output": "sanitized/input/prescriptions/rx_sanjeevani_00040.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "b1e80f6144e9d0e836fc6f40632a717e0182dd42641438d65e5b737bc19e74ef",
+      "output": "sanitized/input/prescriptions/rx_sanjeevani_00049.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "0dd73a5d0e929ad4fe93f5586a687c053f49187c0bedd7bf5009f9dca141897c",
+      "output": "sanitized/input/prescriptions/rx_sanjeevani_00051.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2477a048991dc2b0fccb76f102b44f71c3374b919c1bbdb4f9373d1f1899feee",
+      "output": "sanitized/input/prescriptions/rx_sanjeevani_00052.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "237de845f51e2fb2e89725483683767b02666b4123ac9ddfb7cf6b7485cfad0d",
+      "output": "sanitized/input/prescriptions/rx_sanjeevani_00057.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "1fff0b2e98554ae874e5d37ba602af70fde4b596905a2e8fd89071b5c477d14e",
+      "output": "sanitized/input/prescriptions/rx_sanjeevani_00060.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "bdb16a15ab85f862a05c20fcda85471c4ea35807ff0b41b7dac0bb4877da6986",
+      "output": "sanitized/input/prescriptions/rx_sanjeevani_00061.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "50577f8e11e84aac626f1e18e2de0bf14a5f7b1c194c1bc0f8d527c333ec7fb2",
+      "output": "sanitized/input/prescriptions/rx_sanjeevani_00066.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "9cb306f2a36c414a9440283b1c556ecbd8be95e618f8d427748114166b3a8852",
+      "output": "sanitized/input/prescriptions/rx_sanjeevani_00067.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "6ae2aaf6d3fa2086b37906e9d7d7e37afb0e2871755ed2f2a36b91a40ea40f0f",
+      "output": "sanitized/input/prescriptions/rx_sanjeevani_00071.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "af74c2b750284d20affacb3a0c36700c21ae7bd149997ca1808f84e0e28467e4",
+      "output": "sanitized/input/prescriptions/rx_sanjeevani_00076.txt",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "90b4b08b83639d1fab4e7afbcde8248fb3975e0b28dc9f0b88599ec582d74745",
+      "output": "sanitized/input/registration/arogya_legacy_export.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "e7b182fdedaa86fc55a8a4618079ae1f984a2b70f75842753a8b2c90d664c95e",
+      "output": "sanitized/input/registration/record_sx4gv964.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "4768fb468c9181a6eaa9500727cc6bab8181b78765159fd73634092f5955e56b",
+      "output": "sanitized/input/registration/jeevanjyoti_patients.tsv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2d11b4b60e5d2aaafb72d477685aa91379eb3b9cc31497bfa098fee0d856e1ec",
+      "output": "sanitized/input/registration/sanjeevani_registration (1).csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "2d11b4b60e5d2aaafb72d477685aa91379eb3b9cc31497bfa098fee0d856e1ec",
+      "output": "sanitized/input/registration/sanjeevani_registration.csv",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "ba90f76fb0c035f9401f807d3c91296bbc2aeff6714126e9c41509057e3eb1b5",
+      "output": "sanitized/truth/raw_attack.json",
+      "status": "sanitized"
+    },
+    {
+      "input_sha256": "bdf3e802a53ba1cbcec35efb12a2b7df23a42660c8962c2f76b94da0e15c35be",
+      "output": "sanitized/truth/truth.json",
+      "status": "sanitized"
+    }
+  ],
+  "counts": {
+    "files_total": 206,
+    "files_sanitized": 198,
+    "files_quarantined": 8,
+    "records_processed": 1061,
+    "identifiers_detected": 12896,
+    "records_linked": 981,
+    "records_generalized": 958,
+    "records_suppressed": 0,
+    "records_quarantined": 0
+  },
+  "entities": {
+    "AADHAAR": 369,
+    "AADHAAR_MASKED": 48,
+    "ABHA_NUMBER": 138,
+    "DOB": 111,
+    "EMAIL": 58,
+    "FILENAME": 41,
+    "HOUSE": 408,
+    "INSURANCE_ID": 66,
+    "LANDMARK": 186,
+    "LOCALITY": 315,
+    "MRN": 1687,
+    "PAN": 44,
+    "PATIENT_NAME": 5872,
+    "PHONE": 1090,
+    "PIN": 880,
+    "RELATIVE_NAME": 462,
+    "TEHSIL": 453,
+    "VILLAGE": 668
+  },
+  "timing": {
+    "seconds": 27.67
+  },
+  "resources": {
+    "peak_rss_mb": 72.3
+  }
+}

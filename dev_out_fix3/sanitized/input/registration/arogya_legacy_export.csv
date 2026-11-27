@@ -1,0 +1,11 @@
+PatientID,LastName,FirstName,Sex,DOB (MM/DD/YYYY),Guardian,Street,City,District,Zip,Phone,Email,Registered (MM/DD/YYYY),Notes
+PSN-H3PM98D1,[PATIENT_NAME],[PATIENT_NAME],M,[DOB],[RELATIVE_NAME],"[HOUSE], [LOCALITY]",Sitapur,Sitapur,261***,[PHONE],,09/18/2025,"Pt allergic to sulfa drugs.
+Old card merged - verify identity on next visit."
+PSN-5P1BT87T,[PATIENT_NAME],[PATIENT_NAME],M,[DOB],[RELATIVE_NAME],[HOUSE],[VILLAGE],Uttar Pradesh,[PIN],[PHONE],,02/02/2025,Temp 101.2°F on arrival – sent to emergency.
+PSN-8VT4JYVB,[PATIENT_NAME],[PATIENT_NAME],F,[DOB],[RELATIVE_NAME],"[HOUSE], [LOCALITY]",[VILLAGE],Uttar Pradesh,[PIN],[PHONE],,04/11/2024,
+PSN-V28SV62F,,[PATIENT_NAME],M,[DOB],[RELATIVE_NAME],"[HOUSE], [LOCALITY]",[VILLAGE],Uttar Pradesh,[PIN],[PHONE],,10/03/2025,
+PSN-9S65A99K,[PATIENT_NAME],[PATIENT_NAME],F,[DOB],[RELATIVE_NAME],[HOUSE],[VILLAGE],Uttar Pradesh,[PIN],[PHONE],[EMAIL],01/24/2027,"Pt allergic to sulfa drugs.
+Old card merged - verify identity on next visit."
+PSN-V28SV62F,,[PATIENT_NAME],M,[DOB],[RELATIVE_NAME],"[HOUSE], [LOCALITY]",[VILLAGE],Uttar Pradesh,[PIN],[PHONE],,08/27/2025,
+PSN-K7A0Z203,[PATIENT_NAME],[PATIENT_NAME],M,[DOB],[RELATIVE_NAME],[HOUSE],[VILLAGE],Uttar Pradesh,[PIN],[PHONE],,12/30/2025,Referred by ASHA worker of the [VILLAGE].
+PSN-94VEJ55K,[PATIENT_NAME],[PATIENT_NAME],F,[DOB],[RELATIVE_NAME],[HOUSE],Sitapur,Sitapur,261***,[PHONE],,01/24/2027,

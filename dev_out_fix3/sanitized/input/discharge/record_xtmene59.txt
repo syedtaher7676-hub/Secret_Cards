@@ -1,0 +1,24 @@
+JEEVAN JYOTI CHARITABLE HOSPITAL, BARABANKI
+DISCHARGE SUMMARY
+
+Patient Name: PSN-BTK2BETS        Age/Sex: 40-59 Yrs/F
+UHID: [MRN]        IPD No: [MRN]
+W/o [RELATIVE_NAME]
+Address: [HOUSE], [LANDMARK], Vill. [PATIENT_NAME], [TEHSIL], Distt. [DISTRICT] - [PIN]
+Mobile: [PHONE]
+Consultant: Dr. Imtiaz Ahmed (MS Surgery)
+Ward/Bed: Ward 8 (Surgery) / Bed 29
+Date of Admission: 16-09-2025
+Date of Discharge: 26-09-2025
+
+Diagnosis: Chronic kidney disease, stage 3 (N18.3); 
+Presenting complaints: C/O fever for 5 days, generalised weakness.
+History: No K/C/O DM/HTN. No significant past history.
+Course in hospital: Patient admitted with above complaints. BP 131/76 mmHg, Pulse 93/min, Temp 99.0 F, SpO2 97%. Haemoglobin 11.0 g/dL. Random Blood Sugar 320 mg/dL. Serum Creatinine 2.2 mg/dL. Treated conservatively. [PATIENT_NAME] ki condition ab stable hai.
+Procedure: Inguinal hernia repair done on day 2.
+
+Medications on discharge:
+ 1. Tab Amlodipine 5 mg 0-0-1 x 15 days
+
+Advice: Low salt, diabetic diet. Review in OPD after 2 weeks with Dr. Imtiaz Ahmed.
+Attendant: [RELATIVE_NAME], Mob. [PHONE]

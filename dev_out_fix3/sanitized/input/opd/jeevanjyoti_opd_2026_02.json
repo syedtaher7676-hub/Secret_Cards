@@ -1,0 +1,284 @@
+{
+  "_export meta": {
+    "system": "eHospital OPD module",
+    "hospital": "Jeevan Jyoti Charitable Hospital",
+    "exported by": "opd.records.clerk",
+    "generated at": "2026-02-28T18:00:00+05:30"
+  },
+  "visits": [
+    {
+      "visit id": "OPD/26/02/00101",
+      "patient ref": "PSN-VQJHQM2G",
+      "visit date": "05-04-2026",
+      "department": "Medicine",
+      "doctor": "Dr. Ramesh Srivastava",
+      "complaints": "6 दिन से पेट दर्द",
+      "history": "H/O TB 10 yrs back, completed ATT",
+      "vitals": {
+        "bp": "121/71",
+        "pulse": 113,
+        "temp f": 97.9,
+        "spo2": 91,
+        "weight kg": 68
+      },
+      "diagnosis": [
+        {
+          "code": "E11.9",
+          "display": "Type 2 diabetes mellitus without complications"
+        },
+        {
+          "code": "N39.0",
+          "display": "Urinary tract infection, site not specified"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Metformin",
+          "strength": "500 mg",
+          "frequency": "1-0-1",
+          "duration": "14 days"
+        },
+        {
+          "drug": "Glimepiride",
+          "strength": "1 mg",
+          "frequency": "1-0-0",
+          "duration": "7 days"
+        },
+        {
+          "drug": "Doxycycline",
+          "strength": "100 mg",
+          "frequency": "1-0-1",
+          "duration": "5 days"
+        },
+        {
+          "drug": "Pantoprazole",
+          "strength": "40 mg",
+          "frequency": "1-0-0",
+          "duration": "30 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 121/71, dawai time pe le rahe hain. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "60-69/F",
+        "mobile": "[PHONE]"
+      }
+    },
+    {
+      "visit id": "OPD/26/02/00102",
+      "patient ref": "PSN-7KAK8AAH",
+      "visit date": "31-10-2025",
+      "department": "Medicine",
+      "doctor": "Dr. Ramesh Srivastava",
+      "complaints": "C/O headache and giddiness x 8 days",
+      "history": "K/C/O hypothyroidism",
+      "vitals": {
+        "bp": "117/73",
+        "pulse": 70,
+        "temp f": 98.4,
+        "spo2": 89,
+        "weight kg": 92
+      },
+      "diagnosis": [
+        {
+          "code": "A09",
+          "display": "Infectious gastroenteritis and colitis, unspecified"
+        },
+        {
+          "code": "J45.9",
+          "display": "Asthma, unspecified"
+        },
+        {
+          "code": "D64.9",
+          "display": "Anaemia, unspecified"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "ORS",
+          "strength": "1 sachet",
+          "frequency": "after each loose stool",
+          "duration": "14 days"
+        },
+        {
+          "drug": "Salbutamol inhaler",
+          "strength": "100 mcg",
+          "frequency": "2 puffs",
+          "duration": "30 days"
+        },
+        {
+          "drug": "Ferrous sulphate + Folic acid",
+          "strength": "100 mg + 0.5 mg",
+          "frequency": "0-1-0",
+          "duration": "30 days"
+        },
+        {
+          "drug": "Pantoprazole",
+          "strength": "40 mg",
+          "frequency": "1-0-0",
+          "duration": "5 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 117/73, BP abhi bhi high hai. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "0-19/F",
+        "mobile": "[PHONE]"
+      }
+    },
+    {
+      "visit id": "OPD/26/02/00103",
+      "patient ref": "PSN-N8TZECVY",
+      "visit date": "01-04-2026",
+      "department": "Medicine",
+      "doctor": "Dr. Vandana Kulshrestha",
+      "complaints": "C/O cough with expectoration x 4 weeks",
+      "history": "K/C/O hypothyroidism",
+      "vitals": {
+        "bp": "150/91",
+        "pulse": 98,
+        "temp f": 98.7,
+        "spo2": 96,
+        "weight kg": 40
+      },
+      "diagnosis": [
+        {
+          "code": "I10",
+          "display": "Essential (primary) hypertension"
+        },
+        {
+          "code": "E03.9",
+          "display": "Hypothyroidism, unspecified"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Amlodipine",
+          "strength": "5 mg",
+          "frequency": "0-0-1",
+          "duration": "7 days"
+        },
+        {
+          "drug": "Telmisartan",
+          "strength": "40 mg",
+          "frequency": "1-0-0",
+          "duration": "7 days"
+        },
+        {
+          "drug": "Ramipril",
+          "strength": "5 mg",
+          "frequency": "0-0-1",
+          "duration": "7 days"
+        },
+        {
+          "drug": "Levothyroxine",
+          "strength": "50 mcg",
+          "frequency": "1-0-0",
+          "duration": "30 days"
+        },
+        {
+          "drug": "Pantoprazole",
+          "strength": "40 mg",
+          "frequency": "1-0-0",
+          "duration": "5 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 150/91, chal phir sakte hain. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "40-49/F",
+        "mobile": "[PHONE]"
+      }
+    },
+    {
+      "visit id": "OPD/26/02/00104",
+      "patient ref": "PSN-PG3QQ8PS",
+      "visit date": "21-03-2026",
+      "department": "Medicine",
+      "doctor": "Dr. Ramesh Srivastava",
+      "complaints": "6 दिन से चक्कर आना",
+      "history": "No H/O DM/HTN",
+      "vitals": {
+        "bp": "147/91",
+        "pulse": 100,
+        "temp f": 98.1,
+        "spo2": 96,
+        "weight kg": 22
+      },
+      "diagnosis": [
+        {
+          "code": "I10",
+          "display": "Essential (primary) hypertension"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Amlodipine",
+          "strength": "5 mg",
+          "frequency": "0-0-1",
+          "duration": "14 days"
+        },
+        {
+          "drug": "Telmisartan",
+          "strength": "40 mg",
+          "frequency": "1-0-0",
+          "duration": "5 days"
+        },
+        {
+          "drug": "Ramipril",
+          "strength": "5 mg",
+          "frequency": "0-0-1",
+          "duration": "5 days"
+        },
+        {
+          "drug": "Pantoprazole",
+          "strength": "40 mg",
+          "frequency": "1-0-0",
+          "duration": "30 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 147/91, bukhar utar gaya hai. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "30-39/M",
+        "mobile": "[PHONE]"
+      }
+    },
+    {
+      "visit id": "OPD/26/02/00105",
+      "patient ref": "PSN-BTK2BETS",
+      "visit date": "18-09-2025",
+      "department": "Nephrology",
+      "doctor": "Dr. Kavya Menon",
+      "complaints": "khansi 2 hafte se",
+      "history": "H/O TB 3 yrs back, completed ATT",
+      "vitals": {
+        "bp": "112/77",
+        "pulse": 67,
+        "temp f": 99.0,
+        "spo2": 93,
+        "weight kg": 26
+      },
+      "diagnosis": [
+        {
+          "code": "N18.3",
+          "display": "Chronic kidney disease, stage 3"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Amlodipine",
+          "strength": "5 mg",
+          "frequency": "0-0-1",
+          "duration": "5 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 112/77, ulti band ho gayi. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "40-59/F",
+        "mobile": "[PHONE]"
+      }
+    }
+  ]
+}

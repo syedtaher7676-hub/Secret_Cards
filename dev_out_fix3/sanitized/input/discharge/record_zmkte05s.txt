@@ -1,0 +1,22 @@
+Sanjeevani Multispeciality Hospital, Lucknow
+डिस्चार्ज सारांश
+
+मरीज़ का नाम: PSN-JH9MJ4MF    आयु: 40-49 वर्ष / महिला
+पति का नाम: [PATIENT_NAME]
+पंजीकरण सं.: [MRN]    आईपीडी सं.: [MRN]
+पता: [HOUSE], [LOCALITY],[LANDMARK], [VILLAGE], [TEHSIL], जिला उन्नाव - 209***
+मोबाइल: [PHONE]
+भर्ती की तारीख: 14/09/2025
+छुट्टी की तारीख: 24/09/2025
+
+निदान: फेफड़ों की टीबी (A15.0); किडनी की पुरानी बीमारी (N18.3); सीओपीडी (J44.9); 
+मरीज़ को 6 दिन से बुखार था। BP 109/81, Pulse 67/min।
+
+Medications on discharge:
+ 1. Tab Rifampicin + Isoniazid 450 mg + 300 mg 1-0-0 x 30 days
+ 2. Tab Amlodipine 5 mg 0-0-1 x 15 days
+ 3. Inh Salbutamol inhaler 100 mcg 2 puffs x 30 days
+ 4. Tab Pantoprazole 40 mg 1-0-0 x 30 days
+
+Advice: Low salt, diabetic diet. Review in OPD after 2 weeks with Dr. Harjeet Bedi.
+Attendant: [RELATIVE_NAME], Mob. [PHONE]

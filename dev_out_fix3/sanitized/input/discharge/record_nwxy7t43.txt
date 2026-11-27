@@ -1,0 +1,24 @@
+SANJEEVANI MULTISPECIALITY HOSPITAL, LUCKNOW
+DISCHARGE SUMMARY
+
+Patient Name: PSN-ZBZNKA7M        Age/Sex: 40-59 Yrs/F
+UHID: [MRN]        IPD No: [MRN]
+W/o [RELATIVE_NAME]
+Address: [HOUSE], [LANDMARK], [VILLAGE], [TEHSIL], Distt. [DISTRICT] - [PIN]
+Mobile: [PHONE]
+Consultant: Dr. Vandana Kulshrestha (MD Medicine)
+Ward/Bed: Ward 4 (Medicine) / Bed 29
+Date of Admission: 31/08/2025
+Date of Discharge: 12/09/2025
+DOB: [DOB]
+
+Diagnosis: Urinary tract infection, site not specified (N39.0); 
+Presenting complaints: C/O fever for 6 days, generalised weakness.
+History: No K/C/O DM/HTN. No significant past history.
+Course in hospital: Patient admitted with above complaints. BP 128/85 mmHg, Pulse 64/min, Temp 99.0 F, SpO2 97%. Haemoglobin 8.2 g/dL. Random Blood Sugar 216 mg/dL. Serum Creatinine 3.2 mg/dL. Treated conservatively. [PATIENT_NAME] ki condition ab stable hai.
+
+Medications on discharge:
+ 1. Cap Doxycycline 100 mg 1-0-1 x 15 days
+
+Advice: Low salt, diabetic diet. Review in OPD after 2 weeks with Dr. Vandana Kulshrestha.
+Attendant: [RELATIVE_NAME], Mob. [PHONE]

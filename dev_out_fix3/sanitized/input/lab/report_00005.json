@@ -1,0 +1,63 @@
+{
+  "lab": "Lifeline Pathology",
+  "report type": "Diagnostic report",
+  "patient": {
+    "name": "PSN-N8TZECVY",
+    "age": "40-49",
+    "sex": "F",
+    "phone": "[PHONE]",
+    "hospital uhid": "[MRN]"
+  },
+  "referred by": "Dr. Vandana Kulshrestha",
+  "collected": "2026-10-23T09:30:00+05:30",
+  "panels": [
+    {
+      "name": "[PATIENT_NAME]",
+      "results": [
+        {
+          "test": "Haemoglobin",
+          "loinc": "718-7",
+          "value": 10.6,
+          "unit": "g/dL",
+          "range": "12.0-16.0"
+        },
+        {
+          "test": "Random Blood Sugar",
+          "loinc": "2345-7",
+          "value": 193,
+          "unit": "mg/dL",
+          "range": "70-140"
+        },
+        {
+          "test": "Serum Creatinine",
+          "loinc": "2160-0",
+          "value": 0.8,
+          "unit": "mg/dL",
+          "range": "0.6-1.2"
+        },
+        {
+          "test": "TSH",
+          "loinc": "3016-3",
+          "value": 1.29,
+          "unit": "mIU/L",
+          "range": "0.4-4.0"
+        },
+        {
+          "test": "Total WBC Count",
+          "loinc": "6690-2",
+          "value": 6138,
+          "unit": "/uL",
+          "range": "4000-11000"
+        },
+        {
+          "test": "Serum Sodium",
+          "loinc": "2951-2",
+          "value": 136,
+          "unit": "mmol/L",
+          "range": "135-145"
+        }
+      ]
+    }
+  ],
+  "remarks": "Sample received from [PATIENT_NAME]'s attendant (W/o [RELATIVE_NAME])."
+}

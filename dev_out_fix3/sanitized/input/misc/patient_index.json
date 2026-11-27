@@ -1,0 +1,12 @@
+{
+  "generated": "2026-11-19",
+  "by uhid": {
+    "[MRN]": {
+      "visits": 2,
+      "hospital": "Jeevan Jyoti Charitable Hospital"
+    }
+  },
+  "by name": {
+    "[PATIENT_NAME]": "[MRN]"
+  }
+}

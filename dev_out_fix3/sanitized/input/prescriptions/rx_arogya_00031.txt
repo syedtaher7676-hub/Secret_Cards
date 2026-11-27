@@ -1,0 +1,11 @@
+Arogya Seva Sadan - ओपीडी पर्चा
+नाम: PSN-V28SV62F   आयु: 40-59 वर्ष
+[VILLAGE]
+तारीख: 05/19/2026
+[PATIENT_NAME] को 9 दिन से बुखार है।
+Rx
+1. Inj Ceftriaxone 1 g IV x 1 month
+2. Tab Paracetamol 650mg 1-1-1 x 2 wks
+3. Tab Pantoprazole 40 mg 1-0-0 x 5 days
+Adv: Low salt diet. Review after 2 wks.
+Dr. Ramesh Srivastava (MD Medicine)

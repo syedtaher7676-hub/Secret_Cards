@@ -1,0 +1,194 @@
+{
+  "_export meta": {
+    "system": "eHospital OPD module",
+    "hospital": "Jeevan Jyoti Charitable Hospital",
+    "exported by": "opd.records.clerk",
+    "generated at": "2026-07-28T18:00:00+05:30"
+  },
+  "visits": [
+    {
+      "visit id": "OPD/26/07/00127",
+      "patient ref": "PSN-8W8YX53K",
+      "visit date": "20-09-2026",
+      "department": "Medicine",
+      "doctor": "Dr. Vandana Kulshrestha",
+      "complaints": "C/O headache and giddiness x 6 days",
+      "history": "K/C/O hypothyroidism",
+      "vitals": {
+        "bp": "117/69",
+        "pulse": 66,
+        "temp f": 103.3,
+        "spo2": 99,
+        "weight kg": 74
+      },
+      "diagnosis": [
+        {
+          "code": "A01.0",
+          "display": "Typhoid fever"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Ceftriaxone",
+          "strength": "1 g",
+          "frequency": "IV",
+          "duration": "5 days"
+        },
+        {
+          "drug": "Paracetamol",
+          "strength": "650 mg",
+          "frequency": "1-1-1",
+          "duration": "30 days"
+        },
+        {
+          "drug": "Pantoprazole",
+          "strength": "40 mg",
+          "frequency": "1-0-0",
+          "duration": "14 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 117/69, sugar control nahi hai. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "20-39/M",
+        "mobile": "[PHONE]"
+      }
+    },
+    {
+      "visit id": "OPD/26/07/00128",
+      "patient ref": "PSN-9S65A99K",
+      "visit date": "30-12-2026",
+      "department": "Medicine",
+      "doctor": "Dr. Ramesh Srivastava",
+      "complaints": "C/O burning micturition x 5 days",
+      "history": "H/O snake bite 8 yrs back",
+      "vitals": {
+        "bp": "115/86",
+        "pulse": 65,
+        "temp f": 98.5,
+        "spo2": 98,
+        "weight kg": 48
+      },
+      "diagnosis": [
+        {
+          "code": "K50.9",
+          "display": "Crohn's disease, unspecified"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Paracetamol",
+          "strength": "650 mg",
+          "frequency": "1-1-1",
+          "duration": "7 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 115/86, khana kam kha rahe hain. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "40-59/F",
+        "mobile": "[PHONE]"
+      }
+    },
+    {
+      "visit id": "OPD/26/07/00129",
+      "patient ref": "PSN-4HTXVP88",
+      "visit date": "20-11-2026",
+      "department": "Pulmonology",
+      "doctor": "Dr. Harjeet Bedi",
+      "complaints": "C/O loose stools x 8 days",
+      "history": "K/C/O hypothyroidism",
+      "vitals": {
+        "bp": "113/81",
+        "pulse": 101,
+        "temp f": 97.7,
+        "spo2": 94,
+        "weight kg": 60
+      },
+      "diagnosis": [
+        {
+          "code": "A15.0",
+          "display": "Tuberculosis of lung"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "Rifampicin + Isoniazid",
+          "strength": "450 mg + 300 mg",
+          "frequency": "1-0-0",
+          "duration": "5 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 113/81, raat ko neend theek se aayi. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "0-19/M",
+        "mobile": "[PHONE]"
+      }
+    },
+    {
+      "visit id": "OPD/26/07/00130",
+      "patient ref": "PSN-KBBYT0TS",
+      "visit date": "27-12-2026",
+      "department": "Medicine",
+      "doctor": "Dr. Vandana Kulshrestha",
+      "complaints": "C/O burning micturition x 6 days",
+      "history": "K/C/O HTN on treatment",
+      "vitals": {
+        "bp": "146/91",
+        "pulse": 80,
+        "temp f": 98.4,
+        "spo2": 99,
+        "weight kg": 77
+      },
+      "diagnosis": [
+        {
+          "code": "A09",
+          "display": "Infectious gastroenteritis and colitis, unspecified"
+        },
+        {
+          "code": "I10",
+          "display": "Essential (primary) hypertension"
+        }
+      ],
+      "rx": [
+        {
+          "drug": "ORS",
+          "strength": "1 sachet",
+          "frequency": "after each loose stool",
+          "duration": "14 days"
+        },
+        {
+          "drug": "Amlodipine",
+          "strength": "5 mg",
+          "frequency": "0-0-1",
+          "duration": "30 days"
+        },
+        {
+          "drug": "Telmisartan",
+          "strength": "40 mg",
+          "frequency": "1-0-0",
+          "duration": "5 days"
+        },
+        {
+          "drug": "Ramipril",
+          "strength": "5 mg",
+          "frequency": "0-0-1",
+          "duration": "14 days"
+        },
+        {
+          "drug": "Pantoprazole",
+          "strength": "40 mg",
+          "frequency": "1-0-0",
+          "duration": "5 days"
+        }
+      ],
+      "notes": "[PATIENT_NAME] ka BP 146/91, sugar control nahi hai. Review after 2 weeks.",
+      "patient": {
+        "name": "[PATIENT_NAME]",
+        "age sex": "70-79/M",
+        "mobile": "[PHONE]"
+      }
+    }
+  ]
+}

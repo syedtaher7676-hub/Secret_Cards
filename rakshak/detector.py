@@ -1,4 +1,4 @@
-"""Multilingual PII detection, hidden-channel scrubbing, and clinical-safe redaction."""
+﻿"""Multilingual PII detection, hidden-channel scrubbing, and clinical-safe redaction."""
 from __future__ import annotations
 
 import base64
@@ -146,7 +146,7 @@ def classify_field_name(col: str) -> str:
         return "relative_name"
     if s in ("relation", "rel"):
         return "relation"
-    if any(k in s for k in ("patient_name", "patients_name", "first_name", "firstname", "last_name", "lastname", "full_name")) or ("patient" in toks and "name" in toks) or toks & {"naam"} or s in ("name", "first", "last", "local"):
+    if any(k in s for k in ("patient_name", "patients_name", "first_name", "firstname", "last_name", "lastname", "full_name")) or ("patient" in toks) or ("name" in toks) or toks & {"naam"} or s in ("name", "first", "last", "local"):
         return "patient_name"
     if toks & {"uhid", "mrn", "ipd", "opd"} or s in ("reg_no", "registration_no", "patient_id", "patientid", "patient_ref", "hospital_uhid", "adm_no", "patient_id_no"):
         return "mrn"
