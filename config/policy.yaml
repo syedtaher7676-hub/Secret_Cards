@@ -1,0 +1,13 @@
+# Privacy and linkage policy for Rakshak privacy firewall
+age_band_years: 10
+rare_age_band_years: 20
+date_shift_max_days: 180
+date_shift_min_days: 28
+min_group_size: 3
+rare_diagnosis_threshold: 2
+extreme_age_high: 75
+extreme_age_low: 8
+max_json_depth: 2500
+link_threshold: 0.72
+encrypt_quarantine: true
+suppress_dob: true
